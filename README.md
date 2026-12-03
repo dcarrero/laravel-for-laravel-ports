@@ -143,6 +143,8 @@ The following languages are candidates for further strategic expansion.
 | Laravel Morse | Morse code | Increased latency for improved developer experience. |
 | Laravel PDF | PDF | Enterprise document-driven architecture. |
 | Laravel LaTeX | LaTeX | Your application doesn't work, but the documentation looks beautiful. |
+| Laravel Electric Toothbrush | Bluetooth LE | Two minutes of uptime, twice a day. Horizontal scaling by quadrant. |
+| Laravel EMV | Java Card | Every request is a transaction. Please do not remove your card. |
 | Laravel Laravel | PHP | Laravel rewritten in Laravel to achieve maximum Laravel. |
 
 All proposed projects are currently in the strategic planning phase, which means somebody has thought of a name.
