@@ -82,6 +82,7 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel Assembly | x86-64 Assembly | [@Dava96](https://github.com/Dava96) | [Dava96/laravel-assembly-x86-64](https://github.com/Dava96/laravel-assembly-x86-64) | Move fast. Preserve registers. |
 | Laravel TS | TypeScript | [@JLarky](https://github.com/JLarky) | [JLarky/laravel-ts](https://github.com/JLarky/laravel-ts) | JavaScript didn't have enough frameworks. |
 | Laravel COBOL (Alternative Edition) | COBOL | [@makelarisjr](https://github.com/makelarisjr) | [makelarisjr/laravel-cobol](https://github.com/makelarisjr/laravel-cobol) | Competition in the rapidly growing COBOL framework market. |
+| Laravel FORTRAN | Fortran | [@wearetherobots](https://github.com/wearetherobots) | [wearetherobots/laravel-fortran](https://github.com/wearetherobots/laravel-fortran) | High-performance computing for low-stakes CRUD. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
@@ -115,7 +116,6 @@ The following languages are candidates for further strategic expansion.
 
 | Proposed framework | Language | Strategic justification |
 | --- | --- | --- |
-| Laravel FORTRAN | Fortran | Supercomputer-grade CRUD operations. |
 | Laravel LISP | Lisp | More parentheses. More context. |
 | Laravel Pascal | Pascal | Begin confidently. End optionally. |
 | Laravel Forth | Forth | Full-stack development. Literally. |
