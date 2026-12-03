@@ -82,6 +82,7 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel Assembly | x86-64 Assembly | [@Dava96](https://github.com/Dava96) | [Dava96/laravel-assembly-x86-64](https://github.com/Dava96/laravel-assembly-x86-64) | Move fast. Preserve registers. |
 | Laravel TS | TypeScript | [@JLarky](https://github.com/JLarky) | [JLarky/laravel-ts](https://github.com/JLarky/laravel-ts) | JavaScript didn't have enough frameworks. |
 | Laravel COBOL (Alternative Edition) | COBOL | [@makelarisjr](https://github.com/makelarisjr) | [makelarisjr/laravel-cobol](https://github.com/makelarisjr/laravel-cobol) | Competition in the rapidly growing COBOL framework market. |
+| Laravel Binary | Machine code | [@xNiicki](https://github.com/xNiicki) | [xNiicki/laravel-binary](https://github.com/xNiicki/laravel-binary) | Removing the compiler to eliminate the middleman. Straight off the roadmap below. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
@@ -137,7 +138,6 @@ The following languages are candidates for further strategic expansion.
 | Laravel Minecraft | Redstone | Distributed computing, one block at a time. |
 | Laravel Punch Cards | Punch cards | Physical source control with unlimited offline availability. |
 | Laravel Morse | Morse code | Increased latency for improved developer experience. |
-| Laravel Binary | Machine code | Removing the compiler to eliminate the middleman. |
 | Laravel PDF | PDF | Enterprise document-driven architecture. |
 | Laravel LaTeX | LaTeX | Your application doesn't work, but the documentation looks beautiful. |
 | Laravel Laravel | PHP | Laravel rewritten in Laravel to achieve maximum Laravel. |
