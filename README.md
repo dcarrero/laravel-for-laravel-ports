@@ -5,7 +5,7 @@
 ### The repository for ambitious repositories.
 
 <p>
-<img src="https://img.shields.io/badge/ports-9%20and%20counting-ff2d20?style=flat-square" alt="Ports: 9 and counting">
+<img src="https://img.shields.io/badge/ports-15%20and%20counting-ff2d20?style=flat-square" alt="Ports: 15 and counting">
 <img src="https://img.shields.io/badge/purpose-questionable-orange?style=flat-square" alt="Purpose: questionable">
 <img src="https://img.shields.io/badge/AI--first-obviously-ff2d20?style=flat-square" alt="AI-first: obviously">
 <img src="https://img.shields.io/badge/architecture-optional-lightgrey?style=flat-square" alt="Architecture: optional">
@@ -28,8 +28,8 @@
 
 <table>
 <tr><th></th><th>Official ports</th><th>Community ports</th><th>Laravel (PHP)</th></tr>
-<tr><td>Implementations</td><td>2</td><td>🏆 <b>7</b></td><td>1</td></tr>
-<tr><td>Languages covered</td><td>2</td><td>🏆 <b>6</b> <sub>(COBOL twice, for redundancy)</sub></td><td>1</td></tr>
+<tr><td>Implementations</td><td>2</td><td>🏆 <b>13</b></td><td>1</td></tr>
+<tr><td>Languages covered</td><td>2</td><td>🏆 <b>12</b> <sub>(COBOL twice, for redundancy)</sub></td><td>1</td></tr>
 <tr><td>Time to ship a new port</td><td>Undisclosed</td><td>🏆 <b>~1 evening</b></td><td>N/A</td></tr>
 <tr><td>Times anyone asked for it</td><td>Debatable</td><td>🏆 <b>0</b></td><td>Millions</td></tr>
 <tr><td>Removed from Reddit</td><td>No</td><td>🏆 <b>Yes</b></td><td>No</td></tr>
