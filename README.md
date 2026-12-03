@@ -83,6 +83,8 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel TS | TypeScript | [@JLarky](https://github.com/JLarky) | [JLarky/laravel-ts](https://github.com/JLarky/laravel-ts) | JavaScript didn't have enough frameworks. |
 | Laravel COBOL (Alternative Edition) | COBOL | [@makelarisjr](https://github.com/makelarisjr) | [makelarisjr/laravel-cobol](https://github.com/makelarisjr/laravel-cobol) | Competition in the rapidly growing COBOL framework market. |
 | Laravel FORTRAN | Fortran | [@wearetherobots](https://github.com/wearetherobots) | [wearetherobots/laravel-fortran](https://github.com/wearetherobots/laravel-fortran) | High-performance computing for low-stakes CRUD. |
+| Laravel Binary | Machine code | [@xNiicki](https://github.com/xNiicki) | [xNiicki/laravel-binary](https://github.com/xNiicki/laravel-binary) | Removing the compiler to eliminate the middleman. |
+| Laravel Brainfuck | Brainfuck | [@garyburgmann](https://github.com/garyburgmann) | [garyburgmann/laravel-brainfuck](https://github.com/garyburgmann/laravel-brainfuck) | Human readability is no longer a bottleneck. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
@@ -123,7 +125,6 @@ The following languages are candidates for further strategic expansion.
 | Laravel Ada | Ada | Military-grade todo lists. |
 | Laravel ALGOL | ALGOL | Structured programming makes a comeback. |
 | Laravel Smalltalk | Smalltalk | Everything is an object, including your technical debt. |
-| Laravel Brainfuck | Brainfuck | Human readability is no longer a bottleneck. |
 | Laravel Whitespace | Whitespace | The world's first truly invisible architecture. |
 | Laravel Malbolge | Malbolge | Finally, a language nobody pretends to understand. |
 | Laravel LOLCODE | LOLCODE | I CAN HAS PRODUCTION? |
@@ -137,7 +138,6 @@ The following languages are candidates for further strategic expansion.
 | Laravel Minecraft | Redstone | Distributed computing, one block at a time. |
 | Laravel Punch Cards | Punch cards | Physical source control with unlimited offline availability. |
 | Laravel Morse | Morse code | Increased latency for improved developer experience. |
-| Laravel Binary | Machine code | Removing the compiler to eliminate the middleman. |
 | Laravel PDF | PDF | Enterprise document-driven architecture. |
 | Laravel LaTeX | LaTeX | Your application doesn't work, but the documentation looks beautiful. |
 | Laravel Laravel | PHP | Laravel rewritten in Laravel to achieve maximum Laravel. |
