@@ -5,7 +5,7 @@
 ### The repository for ambitious repositories.
 
 <p>
-<img src="https://img.shields.io/badge/ports-9%20and%20counting-ff2d20?style=flat-square" alt="Ports: 9 and counting">
+<img src="https://img.shields.io/badge/ports-16%20and%20counting-ff2d20?style=flat-square" alt="Ports: 16 and counting">
 <img src="https://img.shields.io/badge/purpose-questionable-orange?style=flat-square" alt="Purpose: questionable">
 <img src="https://img.shields.io/badge/AI--first-obviously-ff2d20?style=flat-square" alt="AI-first: obviously">
 <img src="https://img.shields.io/badge/architecture-optional-lightgrey?style=flat-square" alt="Architecture: optional">
@@ -28,8 +28,8 @@
 
 <table>
 <tr><th></th><th>Official ports</th><th>Community ports</th><th>Laravel (PHP)</th></tr>
-<tr><td>Implementations</td><td>2</td><td>🏆 <b>7</b></td><td>1</td></tr>
-<tr><td>Languages covered</td><td>2</td><td>🏆 <b>6</b> <sub>(COBOL twice, for redundancy)</sub></td><td>1</td></tr>
+<tr><td>Implementations</td><td>2</td><td>🏆 <b>14</b></td><td>1</td></tr>
+<tr><td>Languages covered</td><td>2</td><td>🏆 <b>13</b> <sub>(COBOL twice, for redundancy)</sub></td><td>1</td></tr>
 <tr><td>Time to ship a new port</td><td>Undisclosed</td><td>🏆 <b>~1 evening</b></td><td>N/A</td></tr>
 <tr><td>Times anyone asked for it</td><td>Debatable</td><td>🏆 <b>0</b></td><td>Millions</td></tr>
 <tr><td>Removed from Reddit</td><td>No</td><td>🏆 <b>Yes</b></td><td>No</td></tr>
@@ -82,6 +82,13 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel Assembly | x86-64 Assembly | [@Dava96](https://github.com/Dava96) | [Dava96/laravel-assembly-x86-64](https://github.com/Dava96/laravel-assembly-x86-64) | Move fast. Preserve registers. |
 | Laravel TS | TypeScript | [@JLarky](https://github.com/JLarky) | [JLarky/laravel-ts](https://github.com/JLarky/laravel-ts) | JavaScript didn't have enough frameworks. |
 | Laravel COBOL (Alternative Edition) | COBOL | [@makelarisjr](https://github.com/makelarisjr) | [makelarisjr/laravel-cobol](https://github.com/makelarisjr/laravel-cobol) | Competition in the rapidly growing COBOL framework market. |
+| Laravel FORTRAN | Fortran | [@wearetherobots](https://github.com/wearetherobots) | [wearetherobots/laravel-fortran](https://github.com/wearetherobots/laravel-fortran) | High-performance computing for low-stakes CRUD. |
+| Laravel Binary | Machine code | [@xNiicki](https://github.com/xNiicki) | [xNiicki/laravel-binary](https://github.com/xNiicki/laravel-binary) | Removing the compiler to eliminate the middleman. |
+| Laravel Brainfuck | Brainfuck | [@garyburgmann](https://github.com/garyburgmann) | [garyburgmann/laravel-brainfuck](https://github.com/garyburgmann/laravel-brainfuck) | Human readability is no longer a bottleneck. |
+| Laravel TI-83 | TI-BASIC | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-ti83](https://github.com/matalaweb/laravel-ti83) | Finally, a use for the calculator you bought for Algebra II. |
+| Laravel AGC | Apollo Guidance Computer Assembly | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-agc](https://github.com/matalaweb/laravel-agc) | If it can land on the Moon, it can handle your login form. |
+| Laravel V | V | [@laravel-v](https://github.com/laravel-v) | [laravel-v/laravel](https://github.com/laravel-v/laravel) | Familiar structure, explicit container, no globals. Also no PHP. |
+| Laravel Nintendogs | C (libnds) | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-nintendogs](https://github.com/matalaweb/laravel-nintendogs) | Models must be fed, walked and petted. Neglected ones run away. |
 | Laravel for Lua | Lua | [@jakeandreoli](https://github.com/jakeandreoli) | [jakeandreoli/laravel-for-lua](https://github.com/jakeandreoli/laravel-for-lua) | The most elegant thing are arrays starting at 1. |
 | Laravel Binary | Machine code | [@xNiicki](https://github.com/xNiicki) | [xNiicki/laravel-binary](https://github.com/xNiicki/laravel-binary) | Removing the compiler to eliminate the middleman. Straight off the roadmap below. |
 
@@ -117,7 +124,6 @@ The following languages are candidates for further strategic expansion.
 
 | Proposed framework | Language | Strategic justification |
 | --- | --- | --- |
-| Laravel FORTRAN | Fortran | Supercomputer-grade CRUD operations. |
 | Laravel LISP | Lisp | More parentheses. More context. |
 | Laravel Pascal | Pascal | Begin confidently. End optionally. |
 | Laravel Forth | Forth | Full-stack development. Literally. |
@@ -125,7 +131,6 @@ The following languages are candidates for further strategic expansion.
 | Laravel Ada | Ada | Military-grade todo lists. |
 | Laravel ALGOL | ALGOL | Structured programming makes a comeback. |
 | Laravel Smalltalk | Smalltalk | Everything is an object, including your technical debt. |
-| Laravel Brainfuck | Brainfuck | Human readability is no longer a bottleneck. |
 | Laravel Whitespace | Whitespace | The world's first truly invisible architecture. |
 | Laravel Malbolge | Malbolge | Finally, a language nobody pretends to understand. |
 | Laravel LOLCODE | LOLCODE | I CAN HAS PRODUCTION? |
@@ -141,9 +146,13 @@ The following languages are candidates for further strategic expansion.
 | Laravel Morse | Morse code | Increased latency for improved developer experience. |
 | Laravel PDF | PDF | Enterprise document-driven architecture. |
 | Laravel LaTeX | LaTeX | Your application doesn't work, but the documentation looks beautiful. |
+| Laravel Electric Toothbrush | Bluetooth LE | Two minutes of uptime, twice a day. Horizontal scaling by quadrant. |
+| Laravel EMV | Java Card | Every request is a transaction. Please do not remove your card. |
 | Laravel Laravel | PHP | Laravel rewritten in Laravel to achieve maximum Laravel. |
 
 All proposed projects are currently in the strategic planning phase, which means somebody has thought of a name.
+
+Checked against GitHub on 2026-12-03: none of them exist yet. The closest matches were an empty repository called LaraLisp and a Pascal package that turned out to be about PascalCase. The roadmap remains fully unimplemented, which is the most stable any roadmap has ever been.
 
 ## 📊 Officially Unofficial Benchmarking Standards
 
