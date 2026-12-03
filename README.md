@@ -85,6 +85,9 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel FORTRAN | Fortran | [@wearetherobots](https://github.com/wearetherobots) | [wearetherobots/laravel-fortran](https://github.com/wearetherobots/laravel-fortran) | High-performance computing for low-stakes CRUD. |
 | Laravel Binary | Machine code | [@xNiicki](https://github.com/xNiicki) | [xNiicki/laravel-binary](https://github.com/xNiicki/laravel-binary) | Removing the compiler to eliminate the middleman. |
 | Laravel Brainfuck | Brainfuck | [@garyburgmann](https://github.com/garyburgmann) | [garyburgmann/laravel-brainfuck](https://github.com/garyburgmann/laravel-brainfuck) | Human readability is no longer a bottleneck. |
+| Laravel TI-83 | TI-BASIC | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-ti83](https://github.com/matalaweb/laravel-ti83) | Finally, a use for the calculator you bought for Algebra II. |
+| Laravel AGC | Apollo Guidance Computer Assembly | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-agc](https://github.com/matalaweb/laravel-agc) | If it can land on the Moon, it can handle your login form. |
+| Laravel V | V | [@laravel-v](https://github.com/laravel-v) | [laravel-v/laravel](https://github.com/laravel-v/laravel) | Familiar structure, explicit container, no globals. Also no PHP. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
@@ -143,6 +146,8 @@ The following languages are candidates for further strategic expansion.
 | Laravel Laravel | PHP | Laravel rewritten in Laravel to achieve maximum Laravel. |
 
 All proposed projects are currently in the strategic planning phase, which means somebody has thought of a name.
+
+Checked against GitHub on 2026-12-03: none of them exist yet. The closest matches were an empty repository called LaraLisp and a Pascal package that turned out to be about PascalCase. The roadmap remains fully unimplemented, which is the most stable any roadmap has ever been.
 
 ## 📊 Officially Unofficial Benchmarking Standards
 
