@@ -89,6 +89,8 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel AGC | Apollo Guidance Computer Assembly | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-agc](https://github.com/matalaweb/laravel-agc) | If it can land on the Moon, it can handle your login form. |
 | Laravel V | V | [@laravel-v](https://github.com/laravel-v) | [laravel-v/laravel](https://github.com/laravel-v/laravel) | Familiar structure, explicit container, no globals. Also no PHP. |
 | Laravel Nintendogs | C (libnds) | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-nintendogs](https://github.com/matalaweb/laravel-nintendogs) | Models must be fed, walked and petted. Neglected ones run away. |
+| Laravel for Lua | Lua | [@jakeandreoli](https://github.com/jakeandreoli) | [jakeandreoli/laravel-for-lua](https://github.com/jakeandreoli/laravel-for-lua) | The most elegant thing are arrays starting at 1. |
+| Laravel Binary | Machine code | [@xNiicki](https://github.com/xNiicki) | [xNiicki/laravel-binary](https://github.com/xNiicki/laravel-binary) | Removing the compiler to eliminate the middleman. Straight off the roadmap below. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
