@@ -1,26 +1,50 @@
-# Laravel for Laravel Ports
+<div align="center">
+
+<img src="art/logo.svg" alt="Laravel for Laravel Ports" width="620">
 
 ### The repository for ambitious repositories.
 
-![Purpose](https://img.shields.io/badge/purpose-questionable-orange)
-![AI First](https://img.shields.io/badge/AI--first-obviously-red)
-![Architecture](https://img.shields.io/badge/architecture-optional-lightgrey)
-![Innovation](https://img.shields.io/badge/innovation-unlimited-success)
-![Maintainability](https://img.shields.io/badge/maintainability-someone%20else's%20problem-blue)
+<p>
+<img src="https://img.shields.io/badge/ports-9%20and%20counting-ff2d20?style=flat-square" alt="Ports: 9 and counting">
+<img src="https://img.shields.io/badge/purpose-questionable-orange?style=flat-square" alt="Purpose: questionable">
+<img src="https://img.shields.io/badge/AI--first-obviously-ff2d20?style=flat-square" alt="AI-first: obviously">
+<img src="https://img.shields.io/badge/architecture-optional-lightgrey?style=flat-square" alt="Architecture: optional">
+<img src="https://img.shields.io/badge/self--promo-community--wide-blueviolet?style=flat-square" alt="Self-promo: community-wide">
+<img src="https://img.shields.io/badge/maintainability-someone%20else's%20problem-blue?style=flat-square" alt="Maintainability: someone else's problem">
+</p>
 
 **One framework. Every language. No questions asked.**
 
-## About
+[The Emperor](#-the-supreme-god-king-emperor) ·
+[Official Heirs](#-the-official-heirs) ·
+[The Multiverse](#-the-laravel-multiverse) ·
+[Scriptures](#-the-ancient-scriptures) ·
+[About](#about) ·
+[Roadmap](#-the-roadmap-nobody-asked-for) ·
+[FAQ](#frequently-asked-questions) ·
+[Contributing](#contributing)
 
-Software development is changing.
+<br><br>
 
-As AI agents become increasingly capable of generating entire frameworks, we are rapidly approaching a future where every programming language deserves its own Laravel implementation.
+<table>
+<tr><th></th><th>Official ports</th><th>Community ports</th><th>Laravel (PHP)</th></tr>
+<tr><td>Implementations</td><td>2</td><td>🏆 <b>7</b></td><td>1</td></tr>
+<tr><td>Languages covered</td><td>2</td><td>🏆 <b>6</b> <sub>(COBOL twice, for redundancy)</sub></td><td>1</td></tr>
+<tr><td>Time to ship a new port</td><td>Undisclosed</td><td>🏆 <b>~1 evening</b></td><td>N/A</td></tr>
+<tr><td>Times anyone asked for it</td><td>Debatable</td><td>🏆 <b>0</b></td><td>Millions</td></tr>
+<tr><td>Removed from Reddit</td><td>No</td><td>🏆 <b>Yes</b></td><td>No</td></tr>
+</table>
 
-Nobody asked for this future. But here we are.
+<sub>Methodology: counted by hand, rounded in our favour. Run it yourself: <code>ls</code></sub>
 
-Laravel for Laravel Ports is a community-maintained collection of official, unofficial, experimental, historical, spiritual, and emotionally questionable Laravel implementations.
+</div>
 
-Our mission is simple: **no programming language shall remain un-Laraveled.**
+---
+
+> [!IMPORTANT]
+> **Laravel for Laravel Ports is an unofficial, satirical collection.** It is not affiliated with, endorsed by, or connected to Laravel or Laravel Holdings Inc. "Laravel" is used here purely for parody and commentary. Unlike some of the projects listed below.
+
+---
 
 ## 👑 The Supreme God-King Emperor
 
@@ -34,27 +58,34 @@ The original. The legend. The framework that actually needed to exist.
 
 All other editions shall acknowledge its sovereignty until their next benchmark suggests otherwise.
 
+## 🏛️ The Official Heirs
+
+Released by Laravel itself, on the same evening, to a community that had questions.
+
+| Framework | Language | Creator / Maintainer | Repository | Strategic justification |
+| --- | --- | --- | --- | --- |
+| Laravel Rust | Rust | [@laravel](https://github.com/laravel) | [laravel/rust-framework](https://github.com/laravel/rust-framework) | Memory safety, because business logic was apparently not difficult enough. |
+| Laravel Go | Go | [@laravel](https://github.com/laravel) | [laravel/go](https://github.com/laravel/go) | One systems-language port per evening felt unambitious. |
+
+Official status does not automatically make a project less ridiculous. It does, however, make it harder to remove from Reddit.
+
 ## 🌍 The Laravel Multiverse
 
-A rapidly expanding collection of frameworks solving problems we are still trying to identify.
+The community's response. Written faster than the comment threads about the official ports.
 
-| Framework | Language | Creator / Maintainer | Repository | Status | Strategic justification |
-| --- | --- | --- | --- | --- | --- |
-| Laravel COBOL | COBOL | [@pihedy](https://github.com/pihedy) | [Repository](https://github.com/pihedy/laravel-cobol) | Community | The future started in 1959. |
-| Laravel GOTO | BASIC | [@pihedy](https://github.com/pihedy) | [Repository](https://github.com/pihedy/laravel-goto) | Community | Why Go when you can GOTO? |
-| Laravel Smiley | Emojicode | [@pihedy](https://github.com/pihedy) | [Repository](https://github.com/pihedy/laravel-smiley) | Community | Actual vibe coding. Write once. Read never. |
-| Laravel HolyC | HolyC | [@parablesoft](https://github.com/parablesoft) | [Repository](https://github.com/parablesoft/laravel-holyc) | Community | Dependency injection through divine intervention. |
-| Laravel Assembly | x86-64 Assembly | [@Dava96](https://github.com/Dava96) | [Repository](https://github.com/Dava96/laravel-assembly-x86-64) | Community | Move fast. Preserve registers. |
-| Laravel TS | TypeScript | [@JLarky](https://github.com/JLarky) | [Repository](https://github.com/JLarky/laravel-ts) | Community | JavaScript didn't have enough frameworks. |
-| Laravel COBOL (Alternative Edition) | COBOL | [@makelarisjr](https://github.com/makelarisjr) | [Repository](https://github.com/makelarisjr/laravel-cobol) | Community | Competition in the rapidly growing COBOL framework market. |
-| Laravel Rust | Rust | [@laravel](https://github.com/laravel) | [Repository](https://github.com/laravel/rust-framework) | Official | Memory safety, because business logic was apparently not difficult enough. |
-| Laravel Go | Go | [@laravel](https://github.com/laravel) | [Repository](https://github.com/laravel/go) | Official | The Rust announcement was already a day old. |
+| Framework | Language | Creator / Maintainer | Repository | Strategic justification |
+| --- | --- | --- | --- | --- |
+| Laravel COBOL | COBOL | [@pihedy](https://github.com/pihedy) | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | The future started in 1959. |
+| Laravel GOTO | BASIC | [@pihedy](https://github.com/pihedy) | [pihedy/laravel-goto](https://github.com/pihedy/laravel-goto) | Why Go when you can GOTO? |
+| Laravel Smiley | Emojicode | [@pihedy](https://github.com/pihedy) | [pihedy/laravel-smiley](https://github.com/pihedy/laravel-smiley) | Actual vibe coding. Write once. Read never. |
+| Laravel HolyC | HolyC | [@parablesoft](https://github.com/parablesoft) | [parablesoft/laravel-holyc](https://github.com/parablesoft/laravel-holyc) | Dependency injection through divine intervention. |
+| Laravel Assembly | x86-64 Assembly | [@Dava96](https://github.com/Dava96) | [Dava96/laravel-assembly-x86-64](https://github.com/Dava96/laravel-assembly-x86-64) | Move fast. Preserve registers. |
+| Laravel TS | TypeScript | [@JLarky](https://github.com/JLarky) | [JLarky/laravel-ts](https://github.com/JLarky/laravel-ts) | JavaScript didn't have enough frameworks. |
+| Laravel COBOL (Alternative Edition) | COBOL | [@makelarisjr](https://github.com/makelarisjr) | [makelarisjr/laravel-cobol](https://github.com/makelarisjr/laravel-cobol) | Competition in the rapidly growing COBOL framework market. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
 The distinction is left as an exercise for the AI agent.
-
-Official status does not automatically make a project less ridiculous.
 
 ## 🏺 The Ancient Scriptures
 
@@ -65,6 +96,18 @@ Before AI made questionable architectural decisions scalable, brave developers w
 | COBOL on Wheelchair | COBOL | [@azac](https://github.com/azac) | [Repository](https://github.com/azac/cobol-on-wheelchair) |
 
 Not a Laravel port, but an important historical artifact demonstrating that unreasonable software engineering decisions do not require artificial intelligence.
+
+## About
+
+On a single evening, Laravel officially released ports of the framework to Rust and Go.
+
+The community had opinions. Some wrote long comment threads. Others opened an editor.
+
+Within hours, Laravel existed in COBOL, BASIC and Emojicode. HolyC, x86-64 Assembly, TypeScript and a second COBOL followed, because one COBOL was clearly not enough.
+
+Laravel for Laravel Ports collects them in one place: official, unofficial, experimental, historical, spiritual and emotionally questionable. That way nobody has to post them one by one and get removed for self-promotion.
+
+Our mission is simple: **no programming language shall remain un-Laraveled.**
 
 ## 🚀 The Roadmap Nobody Asked For
 
@@ -166,6 +209,14 @@ They are README-ready. We consider that an important milestone.
 ### Is this repository self-promotion?
 
 No. This repository promotes questionable architectural decisions made by an entire community.
+
+### Why was one of these ports removed from Reddit for self-promotion?
+
+Because it promoted itself. We have learned from that mistake and now promote everyone else at the same time.
+
+### Is there going to be a Laravel for Laravel Ports port?
+
+It is on the roadmap, right after Laravel Laravel.
 
 ### When will the next Laravel port be released?
 
