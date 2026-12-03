@@ -83,7 +83,6 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel TS | TypeScript | [@JLarky](https://github.com/JLarky) | [JLarky/laravel-ts](https://github.com/JLarky/laravel-ts) | JavaScript didn't have enough frameworks. |
 | Laravel COBOL (Alternative Edition) | COBOL | [@makelarisjr](https://github.com/makelarisjr) | [makelarisjr/laravel-cobol](https://github.com/makelarisjr/laravel-cobol) | Competition in the rapidly growing COBOL framework market. |
 | Laravel FORTRAN | Fortran | [@wearetherobots](https://github.com/wearetherobots) | [wearetherobots/laravel-fortran](https://github.com/wearetherobots/laravel-fortran) | High-performance computing for low-stakes CRUD. |
-| Laravel Binary | Machine code | [@xNiicki](https://github.com/xNiicki) | [xNiicki/laravel-binary](https://github.com/xNiicki/laravel-binary) | Removing the compiler to eliminate the middleman. |
 | Laravel Brainfuck | Brainfuck | [@garyburgmann](https://github.com/garyburgmann) | [garyburgmann/laravel-brainfuck](https://github.com/garyburgmann/laravel-brainfuck) | Human readability is no longer a bottleneck. |
 | Laravel TI-83 | TI-BASIC | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-ti83](https://github.com/matalaweb/laravel-ti83) | Finally, a use for the calculator you bought for Algebra II. |
 | Laravel AGC | Apollo Guidance Computer Assembly | [@matalaweb](https://github.com/matalaweb) | [matalaweb/laravel-agc](https://github.com/matalaweb/laravel-agc) | If it can land on the Moon, it can handle your login form. |
