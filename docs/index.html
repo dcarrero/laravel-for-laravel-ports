@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laravel for Laravel Ports (unofficial parody) - The repository for ambitious repositories</title>
+<meta name="description" content="An unofficial, satirical collection of Laravel ports to languages nobody asked for: COBOL, BASIC, Brainfuck, HolyC, TI-83, Nintendogs and more. One framework. Every language. No questions asked.">
+<meta name="theme-color" content="#fdfdfc">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Laravel for Laravel Ports (unofficial parody)">
+<meta property="og:description" content="The repository for ambitious repositories. One framework. Every language. No questions asked.">
+<meta property="og:url" content="https://pihedy.github.io/laravel-for-laravel-ports/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b1b18'/%3E%3Crect x='7' y='7' width='8' height='8' fill='%23fdfdfc'/%3E%3Crect x='17' y='7' width='8' height='8' fill='%23f53003'/%3E%3Crect x='7' y='17' width='8' height='8' fill='%230b5cff'/%3E%3Crect x='17' y='17' width='8' height='8' fill='%237b8150'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fdfdfc;
+    --ink: #1b1b18;
+    --muted: #706f6a;
+    --soft: #8f8e88;
+    --line: #e5e5e0;
+    --red: #f53003;
+    --blue: #0b5cff;
+    --olive: #7b8150;
+    --black: #121210;
+    --sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 var(--sans); }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .skip { position: absolute; left: 1rem; top: -3rem; background: var(--ink); color: #fff; padding: .5rem 1rem; z-index: 50; }
+  .skip:focus { top: .5rem; }
+  .mono { font-family: var(--mono); }
+
+  /* Frame: the page lives between two hairlines */
+  .frame { max-width: 1280px; margin: 0 auto; border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+  .pad { padding-left: 2rem; padding-right: 2rem; }
+
+  /* Parody notice */
+  .notice { background: var(--ink); color: #fff; font-size: .8rem; text-align: center; padding: .45rem 1rem; }
+  .notice strong { font-weight: 600; }
+
+  /* Nav */
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 64px; }
+  .nav-left { display: flex; align-items: center; gap: 2.2rem; min-width: 0; }
+  .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-weight: 500; font-size: .92rem; white-space: nowrap; }
+  .brand small { color: var(--soft); font-weight: 400; }
+  .nav-links { display: flex; gap: 1.6rem; font-size: .88rem; }
+  .nav-links a { text-decoration: none; color: #3d3d39; }
+  .nav-links a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Buttons and chevron links */
+  .btn { display: inline-flex; align-items: center; gap: .65rem; background: var(--ink); color: #fff; text-decoration: none; font: 500 .86rem/1 var(--sans); padding: .75rem 1.1rem; border-radius: 2px; white-space: nowrap; border: 1px solid var(--ink); }
+  .btn:hover { background: #000; }
+  .btn::after, .more::after { content: ""; width: .38em; height: .38em; border-right: 1.5px solid currentColor; border-top: 1.5px solid currentColor; transform: rotate(45deg); display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn.ghost:hover { border-color: var(--ink); }
+  .btn.sm { padding: .55rem .9rem; font-size: .82rem; }
+  .more { display: inline-flex; align-items: center; gap: .55rem; font-size: .86rem; text-decoration: none; }
+  .more:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Hero */
+  .hero { padding-top: 10rem; padding-bottom: 10rem; }
+  .hero h1 { font-size: clamp(2rem, 3.4vw, 2.55rem); line-height: 1.15; font-weight: 500; letter-spacing: -.025em; margin: 0 0 2.6rem; max-width: 16em; }
+  .hero p { color: #4a4a45; max-width: 38em; margin: 0 0 1.5rem; font-size: 1rem; }
+  .hero p a { color: var(--ink); text-underline-offset: 3px; }
+  .hero p strong { color: var(--ink); font-weight: 500; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2.2rem; }
+
+  /* Product family */
+  .family { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+  .product { border-right: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; }
+  .product:last-child { border-right: 0; }
+  .art { position: relative; overflow: hidden; aspect-ratio: 16 / 13; }
+  .art svg { display: block; width: 100%; height: 100%; }
+  .product-body { padding: 1.7rem 2rem 2rem; display: flex; flex-direction: column; flex: 1; }
+  .product h3 { font-size: 1.12rem; font-weight: 500; letter-spacing: -.01em; margin: 0 0 .45rem; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  .product p { color: var(--muted); margin: 0 0 2.5rem; max-width: 19em; }
+  .product .more { margin-top: auto; }
+
+  /* Language strip (where other sites put customer logos) */
+  .langs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem; align-items: center; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-top: 2.4rem; padding-bottom: 2.4rem; }
+  .langs span { text-align: center; color: #8a8a83; font-size: .95rem; letter-spacing: -.01em; white-space: nowrap; }
+  .langs .l1 { font-family: var(--mono); font-weight: 700; letter-spacing: .08em; }
+  .langs .l2 { font-family: Georgia, serif; font-style: italic; font-size: 1.05rem; }
+  .langs .l3 { font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; }
+  .langs .l4 { font-family: var(--mono); font-size: .85rem; }
+  .langs .l5 { font-family: "Palatino Linotype", Palatino, Georgia, serif; font-weight: 700; font-size: 1.05rem; }
+  .langs .l6 { font-weight: 300; font-size: 1.1rem; letter-spacing: .02em; }
+
+  /* Split layout with sticky side nav */
+  .split { display: grid; grid-template-columns: 210px minmax(0, 1fr); }
+  .side { border-right: 1px solid var(--line); padding: 5rem 0 0 2rem; }
+  .side nav { position: sticky; top: 2rem; display: flex; flex-direction: column; gap: .85rem; font-size: .85rem; }
+  .side a { text-decoration: none; color: var(--soft); padding-left: 1rem; margin-left: -1rem; border-left: 2px solid transparent; line-height: 1.3; }
+  .side a:hover, .side a.active { color: var(--ink); border-left-color: var(--ink); }
+  .content > section { border-bottom: 1px solid var(--line); padding: 5rem 2.5rem; scroll-margin-top: 1rem; }
+  .content > section:last-child { border-bottom: 0; }
+
+  /* "Bold lead. Muted continuation." headings */
+  .lead { font-size: clamp(1.3rem, 2.1vw, 1.55rem); line-height: 1.3; font-weight: 500; letter-spacing: -.018em; margin: 0 0 3rem; max-width: 30em; }
+  .lead span { color: var(--soft); }
+  .lead.sub { font-size: 1.12rem; margin: 0 0 1.5rem; }
+  .head-row { display: flex; justify-content: space-between; align-items: baseline; gap: 2rem; margin-bottom: 3rem; }
+  .head-row .lead { margin: 0; }
+  .head-row .more { white-space: nowrap; }
+  .prose { color: var(--muted); max-width: 40em; }
+  .prose p { margin: 0 0 1rem; }
+  .prose strong { color: var(--ink); font-weight: 500; }
+  .after-note { margin-top: 2.5rem; }
+
+  /* Tags */
+  .tag { display: inline-block; font: 500 .7rem/1 var(--sans); color: var(--muted); background: #f1f1ec; border: 1px solid var(--line); border-radius: 3px; padding: .3rem .45rem; white-space: nowrap; letter-spacing: 0; }
+  .tag.red { color: #b52300; background: #fff1ec; border-color: #ffd5c7; }
+  .tag.blue { color: #0a47c4; background: #eef3ff; border-color: #cfdcff; }
+  .tag.gold { color: #6e5100; background: #fbf5e3; border-color: #ecdcae; }
+
+  /* Figure cards (blue) */
+  .figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; align-items: start; }
+  .fig { background: var(--blue); color: #fff; aspect-ratio: 1 / .78; position: relative; overflow: hidden; padding: 1.1rem; }
+  .fig::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.13) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.13) 1px, transparent 1px); background-size: 32px 32px; }
+  .fig .label { position: relative; font: 500 .68rem var(--mono); text-transform: uppercase; letter-spacing: .06em; display: inline-flex; gap: .45rem; align-items: center; }
+  .fig .label::before { content: ""; width: 6px; height: 12px; background: #fff; }
+  .fig b { position: absolute; left: 1.1rem; bottom: .9rem; font-size: clamp(2rem, 3.4vw, 2.6rem); font-weight: 500; letter-spacing: -.03em; line-height: 1; }
+  .fig svg { position: absolute; right: 0; bottom: 0; width: 62%; height: 70%; }
+  .fig-cap { margin: .9rem 0 0; font-size: .88rem; font-weight: 500; }
+  .fig-cap span { display: block; color: var(--soft); font-weight: 400; font-size: .8rem; margin-top: .15rem; }
+
+  /* Comparison table */
+  .compare-wrap { overflow-x: auto; margin-top: 4.5rem; }
+  table.compare { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 520px; }
+  .compare th, .compare td { text-align: left; padding: .95rem 1rem .95rem 0; border-bottom: 1px solid var(--line); vertical-align: top; font-weight: 400; }
+  .compare thead th { font: 500 .7rem var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--soft); border-bottom-color: var(--ink); }
+  .compare tbody th { color: var(--ink); font-weight: 500; }
+  .compare td { color: var(--muted); }
+  .compare td.win { color: var(--ink); font-weight: 500; }
+  .compare td.win small { display: block; color: var(--soft); font-weight: 400; font-size: .78rem; }
+  .compare-foot { margin-top: 1rem; font-size: .8rem; color: var(--soft); }
+  .compare-foot code { font-family: var(--mono); color: var(--ink); }
+
+  /* Row lists (ports, roadmap, heirs) */
+  .rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .row { position: relative; display: grid; grid-template-columns: 2.6rem minmax(0, 1.05fr) minmax(0, .75fr) minmax(0, 1.5fr) 1rem; gap: 1rem; align-items: baseline; padding: 1.05rem 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+  .rows.links .row:hover { background: linear-gradient(90deg, transparent, #f5f5f1 6%, #f5f5f1 94%, transparent); }
+  .row .n { font: .75rem var(--mono); color: var(--soft); }
+  .row .name { font-weight: 500; }
+  .row .name a { text-decoration: none; }
+  .row .name a::after { content: ""; position: absolute; inset: 0; }
+  .row .name a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .row .by { display: block; font-size: .8rem; color: var(--soft); font-weight: 400; margin-top: .15rem; }
+  .row .by a { position: relative; z-index: 1; color: var(--muted); text-underline-offset: 3px; }
+  .row .lang { color: var(--muted); }
+  .row .lang .tag { margin-top: .45rem; }
+  .row .why { color: #3d3d39; }
+  .row .repo { display: block; font: .75rem var(--mono); color: var(--soft); margin-top: .2rem; overflow-wrap: anywhere; }
+  .row .chev { width: .45rem; height: .45rem; border-right: 1.5px solid var(--soft); border-top: 1.5px solid var(--soft); transform: rotate(45deg); align-self: center; justify-self: end; }
+  .row:hover .chev { border-color: var(--ink); }
+
+  /* Filters */
+  .filters { display: grid; gap: 1rem; margin-bottom: 1.4rem; }
+  .search { position: relative; max-width: 380px; }
+  .search svg { position: absolute; left: .8rem; top: 50%; transform: translateY(-50%); color: var(--soft); pointer-events: none; }
+  .search input { width: 100%; height: 42px; padding: 0 .9rem 0 2.3rem; border: 1px solid var(--line); border-radius: 2px; background: #fff; color: var(--ink); font: .9rem var(--sans); }
+  .search input::placeholder { color: var(--soft); }
+  .search input:focus { outline: 2px solid var(--blue); outline-offset: -1px; }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chip { height: 32px; padding: 0 .7rem; border: 1px solid var(--line); border-radius: 2px; background: transparent; color: #4a4a45; font: .8rem var(--sans); cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; }
+  .chip:hover { border-color: var(--ink); color: var(--ink); }
+  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .chip .c { font: .7rem var(--mono); opacity: .6; }
+  .count { font: .72rem var(--mono); color: var(--soft); text-transform: uppercase; letter-spacing: .05em; margin: 1.6rem 0 .8rem; }
+  .empty { padding: 2rem 0; color: var(--muted); border-bottom: 1px solid var(--line); }
+
+  /* Lineage */
+  .throne { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 2.5rem; align-items: start; margin-bottom: 4rem; }
+  .crown-fig { background: var(--red); aspect-ratio: 16 / 11; position: relative; overflow: hidden; }
+  .crown-fig svg { width: 100%; height: 100%; display: block; }
+  .crown-fig .fig-label { position: absolute; top: 1rem; left: 1rem; font: 500 .68rem var(--mono); color: #fff; text-transform: uppercase; letter-spacing: .06em; }
+  .throne h3, .scripture h3 { font-size: 1.12rem; font-weight: 500; margin: 0 0 .3rem; letter-spacing: -.01em; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+  .meta { font: .78rem var(--mono); color: var(--soft); margin: 0 0 1.2rem; }
+
+  /* Scripture */
+  .scripture { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 2.5rem; align-items: center; }
+  .scroll-fig { background: var(--olive); aspect-ratio: 1; display: grid; place-items: center; }
+
+  /* Three column boxes */
+  .boxes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .box { padding: 2rem 1.8rem 2.2rem 0; border-right: 1px solid var(--line); }
+  .box + .box { padding-left: 1.8rem; }
+  .box:last-child { border-right: 0; padding-right: 0; }
+  .box h3 { font-size: .98rem; font-weight: 500; margin: 0 0 .8rem; }
+  .box ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .88rem; display: grid; gap: .35rem; }
+  .box ol { list-style: none; margin: 0; padding: 0; counter-reset: s; color: var(--muted); font-size: .88rem; display: grid; gap: .35rem; }
+  .box ol li { counter-increment: s; display: grid; grid-template-columns: 1.9rem 1fr; }
+  .box ol li::before { content: counter(s, decimal-leading-zero); font: .72rem/1.9 var(--mono); color: var(--soft); }
+  .box p { color: var(--muted); font-size: .88rem; margin: 0 0 .7rem; }
+  .box .last { color: var(--ink); font-weight: 500; margin-top: 1.1rem; }
+  .creed { margin: 2.5rem 0 0; font-size: 1.05rem; font-weight: 500; }
+  .creed span { color: var(--soft); }
+
+  /* FAQ */
+  .faq { border-top: 1px solid var(--line); max-width: 52rem; }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 2.6rem 1fr 1rem; gap: 1rem; align-items: center; padding: 1.05rem 0; font-weight: 500; font-size: .92rem; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary .n { font: .75rem var(--mono); color: var(--soft); font-weight: 400; }
+  .faq summary::after { content: ""; width: .45rem; height: .45rem; border-right: 1.5px solid var(--soft); border-bottom: 1.5px solid var(--soft); transform: rotate(45deg); justify-self: end; transition: transform .15s; }
+  .faq details[open] summary::after { transform: rotate(-135deg); }
+  .faq details p { margin: 0 0 1.2rem 3.6rem; color: var(--muted); }
+
+  /* Contributing */
+  .numbered { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 2.5rem; align-items: end; }
+  .fig-label { font: .7rem var(--mono); color: var(--soft); margin-bottom: .5rem; }
+  .code-fig { background: var(--blue); color: #fff; padding: 1.2rem; position: relative; overflow: hidden; aspect-ratio: 16 / 11; display: flex; flex-direction: column; justify-content: space-between; }
+  .code-fig::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px); background-size: 32px 32px; }
+  .code-fig b { position: relative; font-size: 1.5rem; font-weight: 500; letter-spacing: -.02em; }
+  .code-fig pre { position: relative; margin: 0; font: .72rem/1.65 var(--mono); white-space: pre-wrap; word-break: break-all; color: #dfe8ff; }
+  .code-fig pre .k { color: #fff; font-weight: 600; }
+  .steps { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .steps li { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); font-size: .9rem; align-items: baseline; }
+  .steps .n { font: .75rem var(--mono); color: var(--soft); }
+  .steps .d { color: var(--soft); font-size: .85rem; }
+  .contrib-foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: end; margin-top: 3rem; }
+  .contrib-foot .actions { display: flex; gap: .7rem; flex-wrap: wrap; }
+
+  /* Footer */
+  footer { border-top: 1px solid var(--line); }
+  .foot { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, .6fr)) minmax(0, 1.6fr); gap: 2rem; padding-top: 4rem; padding-bottom: 3rem; }
+  .foot h2 { font-size: .8rem; font-weight: 500; margin: 0 0 1rem; }
+  .foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; font-size: .85rem; }
+  .foot ul a { color: var(--muted); text-decoration: none; }
+  .foot ul a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  .foot .tagline { color: var(--muted); font-size: .85rem; margin: 1rem 0 0; max-width: 16em; }
+  .disclaimer p { color: var(--muted); font-size: .8rem; margin: 0 0 .6rem; }
+  .base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-top: 1.4rem; padding-bottom: 1.6rem; border-top: 1px solid var(--line); font-size: .8rem; color: var(--soft); }
+  .base strong { color: var(--ink); font-weight: 500; }
+
+  /* Responsive */
+  @media (max-width: 1080px) {
+    .nav-links { display: none; }
+    .family { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .product:nth-child(2) { border-right: 0; }
+    .product:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .langs { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 1.6rem; }
+    .split { grid-template-columns: minmax(0, 1fr); }
+    .side { display: none; }
+    .foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .foot .disclaimer { grid-column: 1 / -1; }
+  }
+  @media (max-width: 800px) {
+    .hero { padding-top: 5rem; padding-bottom: 5rem; }
+    .content > section { padding: 4rem 2rem; }
+    .row { grid-template-columns: 2rem minmax(0, 1fr) 1rem; row-gap: .35rem; }
+    .row .name, .row .lang, .row .why { grid-column: 2; }
+    .row .chev { grid-column: 3; grid-row: 1; }
+    .figs { grid-template-columns: minmax(0, 1fr); max-width: 420px; }
+    .boxes { grid-template-columns: minmax(0, 1fr); border-bottom: 0; }
+    .box, .box + .box { padding: 1.8rem 0; border-right: 0; border-bottom: 1px solid var(--line); }
+    .throne, .scripture, .numbered, .contrib-foot { grid-template-columns: minmax(0, 1fr); }
+    .scroll-fig { max-width: 200px; }
+    .head-row { flex-direction: column; gap: 1rem; }
+    .faq summary { grid-template-columns: 2rem 1fr 1rem; }
+    .faq details p { margin-left: 3rem; }
+  }
+  @media (max-width: 600px) {
+    .pad, .content > section { padding-left: 1.15rem; padding-right: 1.15rem; }
+    .family { grid-template-columns: minmax(0, 1fr); }
+    .product, .product:nth-child(2) { border-right: 0; border-bottom: 1px solid var(--line); }
+    .product:last-child { border-bottom: 0; }
+    .art { aspect-ratio: 4 / 3; }
+    .langs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .brand small { display: none; }
+    .chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 -1.15rem; padding: 0 1.15rem .3rem; }
+    .chip { flex: none; }
+    .steps li { grid-template-columns: 2rem minmax(0, 1fr); }
+    .steps .d { grid-column: 2; }
+    .foot { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .foot > div:first-child { grid-column: 1 / -1; }
+    .faq details p { margin-left: 0; }
+  }
+  @media (max-width: 400px) {
+    .brand span { font-size: .84rem; }
+    .nav .btn { padding: .5rem .7rem; font-size: .78rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<script>
+/* ==========================================================================
+   PORT DATA. README.md is the source of truth.
+   To add a port: copy one line of PORTS below, keep the README's wording.
+   status: "emperor" | "official" | "community" | "scripture"
+   ========================================================================== */
+const PORTS = [
+  { status: "emperor",   name: "Laravel, Supreme God-King Emperor", lang: "PHP", creator: "Taylor Otwell & Laravel", repo: "laravel/framework" },
+
+  { status: "official",  name: "Laravel Rust", lang: "Rust", creator: "laravel", repo: "laravel/rust-framework", why: "Memory safety, because business logic was apparently not difficult enough." },
+  { status: "official",  name: "Laravel Go",   lang: "Go",   creator: "laravel", repo: "laravel/go",             why: "One systems-language port per evening felt unambitious." },
+
+  { status: "community", name: "Laravel COBOL", lang: "COBOL", creator: "pihedy", repo: "pihedy/laravel-cobol", why: "The future started in 1959." },
+  { status: "community", name: "Laravel GOTO", lang: "BASIC", creator: "pihedy", repo: "pihedy/laravel-goto", why: "Why Go when you can GOTO?" },
+  { status: "community", name: "Laravel Smiley", lang: "Emojicode", creator: "pihedy", repo: "pihedy/laravel-smiley", why: "Actual vibe coding. Write once. Read never." },
+  { status: "community", name: "Laravel HolyC", lang: "HolyC", creator: "parablesoft", repo: "parablesoft/laravel-holyc", why: "Dependency injection through divine intervention." },
+  { status: "community", name: "Laravel Assembly", lang: "x86-64 Assembly", creator: "Dava96", repo: "Dava96/laravel-assembly-x86-64", why: "Move fast. Preserve registers." },
+  { status: "community", name: "Laravel TS", lang: "TypeScript", creator: "JLarky", repo: "JLarky/laravel-ts", why: "JavaScript didn't have enough frameworks." },
+  { status: "community", name: "Laravel COBOL (Alternative Edition)", lang: "COBOL", creator: "makelarisjr", repo: "makelarisjr/laravel-cobol", why: "Competition in the rapidly growing COBOL framework market." },
+  { status: "community", name: "Laravel FORTRAN", lang: "Fortran", creator: "wearetherobots", repo: "wearetherobots/laravel-fortran", why: "High-performance computing for low-stakes CRUD." },
+  { status: "community", name: "Laravel Brainfuck", lang: "Brainfuck", creator: "garyburgmann", repo: "garyburgmann/laravel-brainfuck", why: "Human readability is no longer a bottleneck." },
+  { status: "community", name: "Laravel TI-83", lang: "TI-BASIC", creator: "matalaweb", repo: "matalaweb/laravel-ti83", why: "Finally, a use for the calculator you bought for Algebra II." },
+  { status: "community", name: "Laravel AGC", lang: "Apollo Guidance Computer Assembly", creator: "matalaweb", repo: "matalaweb/laravel-agc", why: "If it can land on the Moon, it can handle your login form." },
+  { status: "community", name: "Laravel V", lang: "V", creator: "laravelv", repo: "laravelv/laravel", why: "Familiar structure, explicit container, no globals. Also no PHP." },
+  { status: "community", name: "Laravel Nintendogs", lang: "C (libnds)", creator: "matalaweb", repo: "matalaweb/laravel-nintendogs", why: "Models must be fed, walked and petted. Neglected ones run away." },
+  { status: "community", name: "Laravel for Lua", lang: "Lua", creator: "jakeandreoli", repo: "jakeandreoli/laravel-for-lua", why: "The most elegant thing are arrays starting at 1." },
+  { status: "community", name: "Laravel Binary", lang: "Machine code", creator: "xNiicki", repo: "xNiicki/laravel-binary", why: "Removing the compiler to eliminate the middleman. Straight off the roadmap below." },
+  { status: "community", name: "Laravel for DCL", lang: "DCL (OpenVMS)", creator: "tyree731", repo: "tyree731/laravel-for-dcl", why: "VMS has had a scripting language, a process model and a record database since 1978. The web framework was simply late." },
+  { status: "community", name: "Laravel Bash", lang: "Bash", creator: "leostera", repo: "leostera/laravel-sh", why: "A joke that runs. Every request deserves a new shell." },
+  { status: "community", name: "Laravel C", lang: "C", creator: "mostafa-amine", repo: "mostafa-amine/laravel-c", why: "Manual memory management for your todo list." },
+  { status: "community", name: "Larabol", lang: "COBOL", creator: "therecluse26", repo: "therecluse26/larabol", why: "A third COBOL. Redundancy now has redundancy." },
+  { status: "community", name: "Larafrick", lang: "Brainfuck", creator: "therecluse26", repo: "therecluse26/larafrick", why: "Laravel reimagined in idiomatic Brainf*ck. Eight commands, no strings." },
+
+  { status: "scripture", name: "COBOL on Wheelchair", lang: "COBOL", creator: "azac", repo: "azac/cobol-on-wheelchair" },
+];
+
+/* The Roadmap Nobody Asked For (README.md). None of these exist yet. */
+const ROADMAP = [
+  { name: "Laravel LISP", lang: "Lisp", why: "More parentheses. More context." },
+  { name: "Laravel Pascal", lang: "Pascal", why: "Begin confidently. End optionally." },
+  { name: "Laravel Forth", lang: "Forth", why: "Full-stack development. Literally." },
+  { name: "Laravel Prolog", lang: "Prolog", why: "Describe your application and hope it finds a solution." },
+  { name: "Laravel Ada", lang: "Ada", why: "Military-grade todo lists." },
+  { name: "Laravel ALGOL", lang: "ALGOL", why: "Structured programming makes a comeback." },
+  { name: "Laravel Smalltalk", lang: "Smalltalk", why: "Everything is an object, including your technical debt." },
+  { name: "Laravel Whitespace", lang: "Whitespace", why: "The world's first truly invisible architecture." },
+  { name: "Laravel Malbolge", lang: "Malbolge", why: "Finally, a language nobody pretends to understand." },
+  { name: "Laravel LOLCODE", lang: "LOLCODE", why: "I CAN HAS PRODUCTION?" },
+  { name: "Laravel INTERCAL", lang: "INTERCAL", why: "PLEASE deploy to production." },
+  { name: "Laravel Befunge", lang: "Befunge", why: "Two-dimensional architecture for ambitious applications." },
+  { name: "Laravel Excel", lang: "VBA", why: "Enterprise development, straight from accounting." },
+  { name: "Laravel SQL", lang: "SQL", why: "SELECT * FROM framework;" },
+  { name: "Laravel CSS", lang: "CSS", why: "Backend functionality is a styling concern." },
+  { name: "Laravel Scratch", lang: "Scratch", why: "Drag, drop, deploy." },
+  { name: "Laravel Minecraft", lang: "Redstone", why: "Distributed computing, one block at a time." },
+  { name: "Laravel Punch Cards", lang: "Punch cards", why: "Physical source control with unlimited offline availability." },
+  { name: "Laravel Morse", lang: "Morse code", why: "Increased latency for improved developer experience." },
+  { name: "Laravel PDF", lang: "PDF", why: "Enterprise document-driven architecture." },
+  { name: "Laravel LaTeX", lang: "LaTeX", why: "Your application doesn't work, but the documentation looks beautiful." },
+  { name: "Laravel Electric Toothbrush", lang: "Bluetooth LE", why: "Two minutes of uptime, twice a day. Horizontal scaling by quadrant." },
+  { name: "Laravel EMV", lang: "Java Card", why: "Every request is a transaction. Please do not remove your card." },
+  { name: "Laravel Laravel", lang: "PHP", why: "Laravel rewritten in Laravel to achieve maximum Laravel." },
+];
+</script>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="notice" role="note"><strong>Unofficial parody.</strong> Not affiliated with, endorsed by, or connected to Laravel or Laravel Holdings Inc. Unlike some of the projects listed below.</div>
+
+<div class="frame">
+  <header class="nav pad">
+    <div class="nav-left">
+      <a class="brand" href="#top" aria-label="Laravel for Laravel Ports, home">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="10" height="10" fill="#1b1b18"/><rect x="13" y="1" width="10" height="10" fill="#f53003"/><rect x="1" y="13" width="10" height="10" fill="#0b5cff"/><rect x="13" y="13" width="10" height="10" fill="#7b8150"/></svg>
+        <span>Laravel for Laravel Ports <small>unofficial</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#lineage">The Emperor</a>
+        <a href="#multiverse">Multiverse</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+    <a class="btn sm" href="#contributing">Submit a port</a>
+  </header>
+
+  <main id="main">
+    <section class="hero pad" id="top" aria-labelledby="hero-title">
+      <h1 id="hero-title">The repository for ambitious repositories.</h1>
+      <p>Laravel for Laravel Ports is a curated collection of Laravel ports to languages nobody asked for, including <a href="https://github.com/pihedy/laravel-cobol">COBOL</a>, <a href="https://github.com/pihedy/laravel-goto">BASIC</a>, <a href="https://github.com/garyburgmann/laravel-brainfuck">Brainfuck</a>, <a href="https://github.com/parablesoft/laravel-holyc">HolyC</a>, <a href="https://github.com/matalaweb/laravel-ti83">TI-83</a> and <a href="https://github.com/matalaweb/laravel-nintendogs">Nintendogs</a>.</p>
+      <p>On a single evening, Laravel officially released ports of the framework to <a href="https://github.com/laravel/rust-framework">Rust</a> and <a href="https://github.com/laravel/go">Go</a>. The community had opinions. Some wrote long comment threads. Others opened an editor.</p>
+      <p><strong>One framework. Every language. No questions asked.</strong></p>
+      <div class="actions">
+        <a class="btn" href="#multiverse">Browse ports</a>
+        <a class="btn ghost" href="#contributing">Submit a port</a>
+      </div>
+    </section>
+
+    <section class="family" aria-label="The family" id="family"></section>
+
+    <div class="langs pad" aria-label="Some of the languages covered">
+      <span class="l1">COBOL</span>
+      <span class="l2">Fortran</span>
+      <span class="l3">HolyC</span>
+      <span class="l4">+[&gt;Brainfuck&lt;]</span>
+      <span class="l5">TI-BASIC</span>
+      <span class="l6">Emojicode</span>
+    </div>
+
+    <div class="split">
+      <aside class="side" aria-label="On this page">
+        <nav id="sidenav">
+          <a href="#overview">Overview</a>
+          <a href="#lineage">The Emperor</a>
+          <a href="#multiverse">Multiverse</a>
+          <a href="#scriptures">Scriptures</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#strategy">Strategy</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contributing">Contributing</a>
+        </nav>
+      </aside>
+
+      <div class="content">
+        <section id="overview" aria-labelledby="overview-title">
+          <h2 class="lead" id="overview-title">No programming language shall remain un-Laraveled. <span>Within hours, Laravel existed in COBOL, BASIC and Emojicode. HolyC, x86-64 Assembly, TypeScript and a second COBOL followed, because one COBOL was clearly not enough.</span></h2>
+          <div class="figs" id="figs"></div>
+
+          <div class="compare-wrap" role="region" aria-label="Comparison of editions" tabindex="0">
+            <table class="compare">
+              <thead><tr><th scope="col"><span class="sr-only">Metric</span></th><th scope="col">Official ports</th><th scope="col">Community ports</th><th scope="col">Laravel (PHP)</th></tr></thead>
+              <tbody id="compare-body"></tbody>
+            </table>
+          </div>
+          <p class="compare-foot">Methodology: counted by hand, rounded in our favour. Run it yourself: <code>ls</code></p>
+
+          <div class="prose after-note">
+            <p>Laravel for Laravel Ports collects them in one place: official, unofficial, experimental, historical, spiritual and emotionally questionable. That way nobody has to post them one by one and get removed for self-promotion.</p>
+          </div>
+        </section>
+
+        <section id="lineage" aria-labelledby="lineage-title">
+          <h2 class="lead" id="lineage-title">The Supreme God-King Emperor. <span>Before the multiverse, there was Laravel.</span></h2>
+          <div class="throne" id="throne"></div>
+          <h3 class="lead sub">The Official Heirs. <span>Released by Laravel itself, on the same evening, to a community that had questions.</span></h3>
+          <ul class="rows links" id="heirs"></ul>
+          <div class="prose after-note"><p>Official status does not automatically make a project less ridiculous. It does, however, make it harder to remove from Reddit.</p></div>
+        </section>
+
+        <section id="multiverse" aria-labelledby="multiverse-title">
+          <div class="head-row">
+            <h2 class="lead" id="multiverse-title">The Laravel Multiverse. <span>The community's response. Written faster than the comment threads about the official ports.</span></h2>
+            <a class="more" href="#contributing">Submit a port</a>
+          </div>
+          <div class="filters">
+            <div class="search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <label class="sr-only" for="q">Search ports</label>
+              <input id="q" type="search" placeholder="Search ports, languages, creators" autocomplete="off">
+            </div>
+            <div class="chips" id="chips" role="group" aria-label="Filter by language"></div>
+          </div>
+          <p class="count" id="count" aria-live="polite"></p>
+          <ul class="rows links" id="ports"></ul>
+          <noscript><p class="empty">The port directory needs JavaScript. The full list is in the <a href="https://github.com/pihedy/laravel-for-laravel-ports#-the-laravel-multiverse">README</a>.</p></noscript>
+          <div class="prose after-note">
+            <p>Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.</p>
+            <p>The distinction is left as an exercise for the AI agent.</p>
+          </div>
+        </section>
+
+        <section id="scriptures" aria-labelledby="scriptures-title">
+          <h2 class="lead" id="scriptures-title">The Ancient Scriptures. <span>Before AI made questionable architectural decisions scalable, brave developers were already exploring the unknown.</span></h2>
+          <div id="scripture"></div>
+        </section>
+
+        <section id="roadmap" aria-labelledby="roadmap-title">
+          <h2 class="lead" id="roadmap-title">The Roadmap Nobody Asked For. <span>The following languages are candidates for further strategic expansion.</span></h2>
+          <ul class="rows" id="roadmap-list"></ul>
+          <div class="prose after-note">
+            <p>All proposed projects are currently in the strategic planning phase, which means somebody has thought of a name.</p>
+            <p>Checked against GitHub on 2026-12-03: none of them exist yet. The closest matches were an empty repository called LaraLisp and a Pascal package that turned out to be about PascalCase. The roadmap remains fully unimplemented, which is the most stable any roadmap has ever been.</p>
+          </div>
+        </section>
+
+        <section id="strategy" aria-labelledby="strategy-title">
+          <h2 class="lead" id="strategy-title">Enterprise Strategy. <span>Our long-term goal is to support every programming language ever created.</span></h2>
+          <div class="boxes">
+            <div class="box">
+              <h3>Officially Unofficial Benchmarking Standards</h3>
+              <ul>
+                <li>Benchmark the smallest possible CRUD application.</li>
+                <li>Select whichever metric makes your implementation look best.</li>
+                <li>Avoid comparing equivalent feature sets.</li>
+                <li>Compare enterprise hardware against affordable shared VPS instances whenever possible.</li>
+                <li>Measure requests per second, but never years of maintenance.</li>
+                <li>If the results are disappointing, introduce a new metric.</li>
+                <li>If another implementation is faster, release another port.</li>
+                <li>Publish the announcement before anyone asks why.</li>
+              </ul>
+              <p class="last">Actual reproducible benchmarks are also welcome, although they may complicate the marketing strategy.</p>
+            </div>
+            <div class="box">
+              <h3>Our Development Philosophy</h3>
+              <ol>
+                <li>Identify a programming language.</li>
+                <li>Do not identify a problem.</li>
+                <li>Generate a framework.</li>
+                <li>Publish an ambitious roadmap.</li>
+                <li>Benchmark a CRUD endpoint.</li>
+                <li>Announce a revolution.</li>
+                <li>Assign maintenance to a future generation.</li>
+                <li>Repeat in another programming language.</li>
+              </ol>
+            </div>
+            <div class="box">
+              <h3>Sustainable innovation</h3>
+              <p>Once this milestone is achieved, we will begin inventing new programming languages specifically so that Laravel can be ported to them.</p>
+              <p>Every new port creates a new market. Every new market creates a new benchmark. Every new benchmark creates a new announcement.</p>
+              <p>We call this sustainable innovation.</p>
+              <p class="last">Revenue projections are optimistic. Maintenance projections are unavailable.</p>
+            </div>
+          </div>
+          <p class="creed">Just because we can doesn't mean we should. <span>But apparently, we will.</span></p>
+        </section>
+
+        <section id="faq" aria-labelledby="faq-title">
+          <h2 class="lead" id="faq-title">Frequently Asked Questions. <span>Nine of them, answered.</span></h2>
+          <div class="faq">
+            <details><summary><span class="n">01</span>Why does this repository exist?</summary><p>The same question could be asked about several repositories listed above.</p></details>
+            <details><summary><span class="n">02</span>Which implementation should I use in production?</summary><p>PHP.</p></details>
+            <details><summary><span class="n">03</span>Which implementation should I use for my next startup?</summary><p>Whichever has the most impressive benchmark graphic.</p></details>
+            <details><summary><span class="n">04</span>Do I need to understand the programming language?</summary><p>Understanding is considered a legacy development practice.</p></details>
+            <details><summary><span class="n">05</span>Are all these frameworks production-ready?</summary><p>They are README-ready. We consider that an important milestone.</p></details>
+            <details><summary><span class="n">06</span>Is this repository self-promotion?</summary><p>No. This repository promotes questionable architectural decisions made by an entire community.</p></details>
+            <details><summary><span class="n">07</span>Why was one of these ports removed from Reddit for self-promotion?</summary><p>Because it promoted itself. We have learned from that mistake and now promote everyone else at the same time.</p></details>
+            <details><summary><span class="n">08</span>Is there going to be a Laravel for Laravel Ports port?</summary><p>It is on the roadmap, right after Laravel Laravel.</p></details>
+            <details><summary><span class="n">09</span>When will the next Laravel port be released?</summary><p>Possibly before you finish reading this sentence.</p></details>
+          </div>
+        </section>
+
+        <section id="contributing" aria-labelledby="contributing-title">
+          <h2 class="lead" id="contributing-title">Submit your port. <span>Have you built another Laravel port? Excellent. We have several questions, but none of them are important.</span></h2>
+          <div class="numbered">
+            <div>
+              <div class="fig-label" aria-hidden="true">README.md</div>
+              <div class="code-fig" role="img" aria-label="Example README table row for a new port">
+                <b>One row.</b>
+                <pre aria-hidden="true"><span class="k">| Laravel Example | Example |</span>
+[@you](https://github.com/you) |
+[you/laravel-example](https://github.com/you/laravel-example) |
+<span class="k">One convincing sentence. |</span></pre>
+              </div>
+            </div>
+            <div>
+              <p class="prose" style="margin:0 0 1rem">Open a pull request and include:</p>
+              <ol class="steps">
+                <li><span class="n">01</span><span>Framework name</span><span class="d">e.g. Laravel COBOL</span></li>
+                <li><span class="n">02</span><span>Programming language</span><span class="d">e.g. COBOL</span></li>
+                <li><span class="n">03</span><span>Creator or maintainer</span><span class="d">Linked to their GitHub profile</span></li>
+                <li><span class="n">04</span><span>Repository URL</span><span class="d">A public repository</span></li>
+                <li><span class="n">05</span><span>Official or community status</span><span class="d">Which table it belongs in</span></li>
+                <li><span class="n">06</span><span>A convincing strategic justification for its existence</span><span class="d">One sentence</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="contrib-foot">
+            <div class="prose">
+              <p>A working implementation is appreciated. A convincing README is also acceptable.</p>
+              <p>Please credit the original creators and maintainers. This is a community collection, not a competition for ownership of the joke.</p>
+              <p><strong>No framework will be rejected simply because its existence is difficult to justify.</strong></p>
+            </div>
+            <div class="actions">
+              <a class="btn" href="https://github.com/pihedy/laravel-for-laravel-ports/edit/main/README.md">Open a pull request</a>
+              <a class="btn ghost" href="https://github.com/pihedy/laravel-for-laravel-ports#contributing">Contributing guide</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot pad">
+      <div>
+        <a class="brand" href="#top">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="10" height="10" fill="#1b1b18"/><rect x="13" y="1" width="10" height="10" fill="#f53003"/><rect x="1" y="13" width="10" height="10" fill="#0b5cff"/><rect x="13" y="13" width="10" height="10" fill="#7b8150"/></svg>
+          <span>Laravel for Laravel Ports</span>
+        </a>
+        <p class="tagline">Port confidently. Maintain optionally.</p>
+      </div>
+      <div>
+        <h2>Directory</h2>
+        <ul>
+          <li><a href="#lineage">The Emperor</a></li>
+          <li><a href="#multiverse">Multiverse</a></li>
+          <li><a href="#scriptures">Scriptures</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Repository</h2>
+        <ul>
+          <li><a href="https://github.com/pihedy/laravel-for-laravel-ports">GitHub</a></li>
+          <li><a href="https://github.com/pihedy/laravel-for-laravel-ports#contributing">Contributing</a></li>
+          <li><a href="https://github.com/pihedy/laravel-for-laravel-ports/blob/main/LICENSE">License</a></li>
+        </ul>
+      </div>
+      <div class="disclaimer">
+        <h2>Disclaimer</h2>
+        <p>This is an unofficial, community-maintained satirical collection of Laravel-related projects. It is not affiliated with or endorsed by Laravel or Laravel Holdings Inc.</p>
+        <p>Official Laravel projects are identified as such. Community projects may include working frameworks, partial implementations, compiler-generated output, experiments, and parodies.</p>
+        <p>Inclusion does not imply production readiness, feature parity, or technical endorsement.</p>
+        <p>Each linked project is subject to its own license.</p>
+        <p>This repository contains links, documentation, and questionable strategic decisions.</p>
+      </div>
+    </div>
+    <div class="base pad">
+      <span><strong>Laravel for Laravel Ports.</strong> The future of web development is apparently everything.</span>
+      <span>"Laravel" is used here purely for parody and commentary.</span>
+    </div>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const gh = (path) => "https://github.com/" + path;
+  const pad = (n) => String(n).padStart(2, "0");
+
+  const emperor = PORTS.find((p) => p.status === "emperor");
+  const heirs = PORTS.filter((p) => p.status === "official");
+  const community = PORTS.filter((p) => p.status === "community");
+  const scriptures = PORTS.filter((p) => p.status === "scripture");
+
+  const langCount = new Map();
+  community.forEach((p) => langCount.set(p.lang, (langCount.get(p.lang) || 0) + 1));
+
+  // ---- Illustrations: flat shapes drawn here, no external assets ---------------------
+  const range = (n) => Array.from({ length: n }, (_, i) => i);
+  const ART = {
+    crown: `<svg viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="300" fill="#f53003"/><path d="M0 240 L320 180 L320 300 L0 300Z" fill="#b82300"/><g transform="translate(80 78)"><path d="M12 126 L148 126 L148 146 L12 146Z" fill="#8f1b00" transform="translate(0 14)"/><path d="M0 40 L40 74 L80 0 L120 74 L160 40 L148 126 L12 126Z" fill="#ffd9c9"/><path d="M80 0 L120 74 L160 40 L148 126 L80 126Z" fill="#ffbfa6"/><rect x="12" y="126" width="136" height="20" fill="#ff9b77"/><circle cx="80" cy="94" r="11" fill="#fff4ee"/><circle cx="0" cy="40" r="7" fill="#ffd9c9"/><circle cx="80" cy="0" r="7" fill="#ffd9c9"/><circle cx="160" cy="40" r="7" fill="#ffbfa6"/></g></svg>`,
+    rust: `<svg viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="300" fill="#121210"/>${range(18).map((i) => { const x = 54 + (i % 6) * 36, y = 88 + Math.floor(i / 6) * 40; return `<g transform="translate(${x} ${y})"><path d="M0 8 L14 0 L28 8 L14 16Z" fill="#74746c"/><path d="M0 8 L14 16 L14 34 L0 26Z" fill="#3a3a36"/><path d="M28 8 L14 16 L14 34 L28 26Z" fill="#26261f"/></g>`; }).join("")}</svg>`,
+    go: `<svg viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="300" fill="#7b8150"/><g stroke="#a3a87e" stroke-width="1.5">${[40, 80, 120, 160, 200, 240].map((y) => `<line x1="0" y1="${y}" x2="320" y2="${y}"/>`).join("")}</g>${[[30, 40, 0], [140, 40, 0], [250, 40, 0], [70, 80, 0], [200, 80, 0], [110, 120, 1], [170, 160, 1], [230, 200, 1], [20, 160, 0], [60, 240, 0], [190, 240, 0]].map(([x, y, hi]) => `<rect x="${x}" y="${y - 7}" width="${hi ? 34 : 24}" height="14" fill="${hi ? "#f3f2e7" : "#3d4126"}"/>`).join("")}<path d="M127 127 V160 H170 M187 167 V200 H230" fill="none" stroke="#f3f2e7" stroke-width="1.5" stroke-dasharray="3 3"/></svg>`,
+    multiverse: `<svg viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="300" fill="#0b5cff"/><g stroke="rgba(255,255,255,.14)">${range(11).map((i) => `<line x1="${i * 32}" y1="0" x2="${i * 32}" y2="300"/><line x1="0" y1="${i * 32}" x2="320" y2="${i * 32}"/>`).join("")}</g><g fill="none" stroke="#cfe0ff" stroke-width="1.5"><circle cx="160" cy="150" r="46"/><circle cx="160" cy="150" r="82"/><circle cx="160" cy="150" r="118" stroke-dasharray="3 6"/></g><circle cx="160" cy="150" r="20" fill="#fff"/>${community.map((_, i) => { const a = i / community.length * Math.PI * 2; return `<rect x="${(160 + Math.cos(a) * 82 - 5).toFixed(1)}" y="${(150 + Math.sin(a) * 82 - 5).toFixed(1)}" width="10" height="10" fill="#fff"/>`; }).join("")}<rect x="200" y="144" width="12" height="12" fill="#121210"/><rect x="108" y="144" width="12" height="12" fill="#121210"/></svg>`,
+  };
+
+  // ---- Product family ---------------------------------------------------------------------
+  const family = [
+    { art: "crown", title: "Laravel", tag: `<span class="tag gold">Emperor</span>`, text: "The original. The legend. The framework that actually needed to exist.", href: "#lineage", link: "Meet the Emperor" },
+    { art: "rust", title: heirs[0].name, tag: `<span class="tag">Official</span>`, text: heirs[0].why, href: gh(heirs[0].repo), link: "View repository" },
+    { art: "go", title: heirs[1].name, tag: `<span class="tag">Official</span>`, text: heirs[1].why, href: gh(heirs[1].repo), link: "View repository" },
+    { art: "multiverse", title: "The Multiverse", tag: `<span class="tag blue">${community.length} ports</span>`, text: `${community.length} community ports in ${langCount.size} languages, written faster than the comment threads.`, href: "#multiverse", link: "Browse ports" },
+  ];
+  $("#family").innerHTML = family.map((f) => `
+    <article class="product">
+      <div class="art">${ART[f.art]}</div>
+      <div class="product-body">
+        <h3>${esc(f.title)} ${f.tag}</h3>
+        <p>${esc(f.text)}</p>
+        <a class="more" href="${f.href}">${f.link}</a>
+      </div>
+    </article>`).join("");
+
+  // ---- Overview figures ------------------------------------------------------------------------
+  const bars = (heights) => `<svg viewBox="0 0 200 140" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">${heights.map((h, i) => `<g transform="translate(${30 + i * 34} ${140 - h})"><rect width="26" height="${h}" fill="rgba(255,255,255,.18)"/><rect width="26" height="6" fill="rgba(255,255,255,.6)"/></g>`).join("")}</svg>`;
+  const figs = [
+    ["Community implementations", community.length, "Implementations.", `Plus ${heirs.length} official ports and the original.`, [20, 40, 64, 92, 124]],
+    ["Languages covered", langCount.size, "Languages covered.", "COBOL three times and Brainfuck twice, for redundancy.", [30, 30, 72, 72, 112]],
+    ["Time to ship a new port", "~1", "Evening per port.", "Times anyone asked for it: 0.", [112, 72, 42, 20, 8]],
+  ];
+  $("#figs").innerHTML = figs.map(([label, n, cap, sub, h]) => `
+    <div>
+      <div class="fig"><span class="label">${esc(label)}</span>${bars(h)}<b>${esc(n)}</b></div>
+      <p class="fig-cap">${esc(cap)}<span>${esc(sub)}</span></p>
+    </div>`).join("");
+
+  // ---- Comparison table (README numbers; implementation counts from data) ---------------------
+  const rows = [
+    ["Implementations", heirs.length, community.length, 1],
+    ["Languages covered", new Set(heirs.map((p) => p.lang)).size, `${langCount.size}<small>COBOL three times and Brainfuck twice, for redundancy</small>`, 1],
+    ["Time to ship a new port", "Undisclosed", "~1 evening", "N/A"],
+    ["Times anyone asked for it", "Debatable", "0", "Millions"],
+    ["Removed from Reddit", "No", "Yes", "No"],
+  ];
+  $("#compare-body").innerHTML = rows.map(([k, a, b, c]) =>
+    `<tr><th scope="row">${k}</th><td>${a}</td><td class="win">${b}</td><td>${c}</td></tr>`).join("");
+
+  // ---- Lineage ------------------------------------------------------------------------------------
+  $("#throne").innerHTML = `
+    <div class="crown-fig">${ART.crown}<span class="fig-label">Before the multiverse</span></div>
+    <div>
+      <h3>${esc(emperor.name)}</h3>
+      <p class="meta">${esc(emperor.lang)} &middot; ${esc(emperor.creator)}</p>
+      <div class="prose">
+        <p>The original. The legend. The framework that actually needed to exist.</p>
+        <p>All other editions shall acknowledge its sovereignty until their next benchmark suggests otherwise.</p>
+      </div>
+      <p style="margin-top:1.6rem"><a class="more" href="${gh(emperor.repo)}">${esc(emperor.repo)}</a></p>
+    </div>`;
+
+  const portRow = (p, i, tag) => `
+    <li class="row">
+      <span class="n">${pad(i + 1)}</span>
+      <span class="name"><a href="${gh(p.repo)}">${esc(p.name)}</a><span class="by">by <a href="${gh(p.creator)}">@${esc(p.creator)}</a></span></span>
+      <span class="lang">${esc(p.lang)}${tag ? `<br>${tag}` : ""}</span>
+      <span class="why">${esc(p.why)}<span class="repo">${esc(p.repo)}</span></span>
+      <span class="chev" aria-hidden="true"></span>
+    </li>`;
+  $("#heirs").innerHTML = heirs.map((p, i) => portRow(p, i, `<span class="tag">Official</span>`)).join("");
+
+  // ---- Multiverse -----------------------------------------------------------------------------------
+  const vendors = { 2: "two vendors", 3: "three vendors" };
+  const marketTag = (p) => {
+    const n = langCount.get(p.lang);
+    return n > 1 ? `<span class="tag red">Competitive market &middot; ${vendors[n] || n + " vendors"}</span>` : "";
+  };
+
+  let activeLang = "All";
+  const chipsEl = $("#chips");
+  const langs = ["All", ...[...langCount.keys()].sort((a, b) => langCount.get(b) - langCount.get(a) || a.localeCompare(b))];
+  chipsEl.innerHTML = langs.map((l) =>
+    `<button type="button" class="chip" data-lang="${esc(l)}" aria-pressed="${l === "All"}">${esc(l)} <span class="c">${l === "All" ? community.length : langCount.get(l)}</span></button>`).join("");
+  chipsEl.addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
+    if (!b) return;
+    activeLang = b.dataset.lang;
+    chipsEl.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b)));
+    render();
+  });
+  const q = $("#q");
+  q.addEventListener("input", render);
+
+  function render() {
+    const term = q.value.trim().toLowerCase();
+    const list = community.filter((p) =>
+      (activeLang === "All" || p.lang === activeLang) &&
+      (!term || [p.name, p.lang, p.creator, p.repo, p.why].join(" ").toLowerCase().includes(term)));
+    $("#ports").innerHTML = list.length
+      ? list.map((p) => portRow(p, community.indexOf(p), marketTag(p))).join("")
+      : `<li class="empty">No port found. Yet. <a href="#contributing">Submit one</a>.</li>`;
+    $("#count").textContent = `Showing ${list.length} of ${community.length} community ports`;
+  }
+  render();
+
+  // ---- Scriptures -------------------------------------------------------------------------------------
+  const scroll = `<svg viewBox="0 0 120 120" width="60%" aria-hidden="true"><rect x="22" y="16" width="76" height="88" fill="#f3f2e7"/><rect x="14" y="8" width="92" height="12" fill="#3d4126"/><rect x="14" y="100" width="92" height="12" fill="#3d4126"/><g fill="#7b8150">${[32, 44, 56, 68, 80].map((y, i) => `<rect x="32" y="${y}" width="${[56, 44, 56, 36, 48][i]}" height="4"/>`).join("")}</g></svg>`;
+  $("#scripture").innerHTML = scriptures.map((p) => `
+    <div class="scripture">
+      <div class="scroll-fig">${scroll}</div>
+      <div>
+        <h3>${esc(p.name)} <span class="tag gold">Historical artifact</span></h3>
+        <p class="meta">${esc(p.lang)} &middot; by <a href="${gh(p.creator)}">@${esc(p.creator)}</a></p>
+        <div class="prose"><p>Not a Laravel port, but an important historical artifact demonstrating that unreasonable software engineering decisions do not require artificial intelligence.</p></div>
+        <p style="margin-top:1.4rem"><a class="more" href="${gh(p.repo)}">${esc(p.repo)}</a></p>
+      </div>
+    </div>`).join("");
+
+  // ---- Roadmap ------------------------------------------------------------------------------------------
+  $("#roadmap-list").innerHTML = ROADMAP.map((r, i) => `
+    <li class="row">
+      <span class="n">${pad(i + 1)}</span>
+      <span class="name">${esc(r.name)}</span>
+      <span class="lang">${esc(r.lang)}</span>
+      <span class="why">${esc(r.why)}</span>
+      <span aria-hidden="true"></span>
+    </li>`).join("");
+
+  // ---- Side nav: highlight the section in view ------------------------------------------------------------
+  const links = [...document.querySelectorAll("#sidenav a")];
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        links.forEach((a) => {
+          const on = a.getAttribute("href") === "#" + en.target.id;
+          a.classList.toggle("active", on);
+          on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current");
+        });
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    document.querySelectorAll(".content > section").forEach((s) => io.observe(s));
+  }
+})();
+</script>
+</body>
+</html>
