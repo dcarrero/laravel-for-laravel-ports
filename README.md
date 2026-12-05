@@ -97,7 +97,7 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel C | C | [@mostafa-amine](https://github.com/mostafa-amine) | [mostafa-amine/laravel-c](https://github.com/mostafa-amine/laravel-c) | Manual memory management for your todo list. |
 | Larabol | COBOL | [@therecluse26](https://github.com/therecluse26) | [therecluse26/larabol](https://github.com/therecluse26/larabol) | A third COBOL. Redundancy now has redundancy. |
 | Larafrick | Brainfuck | [@therecluse26](https://github.com/therecluse26) | [therecluse26/larafrick](https://github.com/therecluse26/larafrick) | Laravel reimagined in idiomatic Brainf*ck. Eight commands, no strings. |
-| Laravel for ASP | VBScript (Classic ASP) | [@ycs77](https://github.com/ycs77) | [ycs77/laravel-asp](https://github.com/ycs77/laravel-asp) | Modern MVC, now with a required 32-bit application pool. |
+| Laravel for ASP | VBScript (Classic ASP) | [@ycs77](https://github.com/ycs77) | [ycs77/laravel-asp](https://github.com/ycs77/laravel-asp) | Server-side includes were a module system all along. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
