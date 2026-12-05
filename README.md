@@ -5,7 +5,7 @@
 ### The repository for ambitious repositories.
 
 <p>
-<img src="https://img.shields.io/badge/ports-22%20and%20counting-ff2d20?style=flat-square" alt="Ports: 22 and counting">
+<img src="https://img.shields.io/badge/ports-23%20and%20counting-ff2d20?style=flat-square" alt="Ports: 23 and counting">
 <img src="https://img.shields.io/badge/purpose-questionable-orange?style=flat-square" alt="Purpose: questionable">
 <img src="https://img.shields.io/badge/AI--first-obviously-ff2d20?style=flat-square" alt="AI-first: obviously">
 <img src="https://img.shields.io/badge/architecture-optional-lightgrey?style=flat-square" alt="Architecture: optional">
@@ -30,8 +30,8 @@
 
 <table>
 <tr><th></th><th>Official ports</th><th>Community ports</th><th>Laravel (PHP)</th></tr>
-<tr><td>Implementations</td><td>2</td><td>🏆 <b>20</b></td><td>1</td></tr>
-<tr><td>Languages covered</td><td>2</td><td>🏆 <b>17</b> <sub>(COBOL three times and Brainfuck twice, for redundancy)</sub></td><td>1</td></tr>
+<tr><td>Implementations</td><td>2</td><td>🏆 <b>21</b></td><td>1</td></tr>
+<tr><td>Languages covered</td><td>2</td><td>🏆 <b>18</b> <sub>(COBOL three times and Brainfuck twice, for redundancy)</sub></td><td>1</td></tr>
 <tr><td>Time to ship a new port</td><td>Undisclosed</td><td>🏆 <b>~1 evening</b></td><td>N/A</td></tr>
 <tr><td>Times anyone asked for it</td><td>Debatable</td><td>🏆 <b>0</b></td><td>Millions</td></tr>
 <tr><td>Removed from Reddit</td><td>No</td><td>🏆 <b>Yes</b></td><td>No</td></tr>
@@ -97,6 +97,7 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel C | C | [@mostafa-amine](https://github.com/mostafa-amine) | [mostafa-amine/laravel-c](https://github.com/mostafa-amine/laravel-c) | Manual memory management for your todo list. |
 | Larabol | COBOL | [@therecluse26](https://github.com/therecluse26) | [therecluse26/larabol](https://github.com/therecluse26/larabol) | A third COBOL. Redundancy now has redundancy. |
 | Larafrick | Brainfuck | [@therecluse26](https://github.com/therecluse26) | [therecluse26/larafrick](https://github.com/therecluse26/larafrick) | Laravel reimagined in idiomatic Brainf*ck. Eight commands, no strings. |
+| Laravel for ASP | VBScript (Classic ASP) | [@ycs77](https://github.com/ycs77) | [ycs77/laravel-asp](https://github.com/ycs77/laravel-asp) | Server-side includes were a module system all along. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
