@@ -23,6 +23,7 @@
 [Scriptures](#-the-ancient-scriptures) ·
 [About](#about) ·
 [Roadmap](#-the-roadmap-nobody-asked-for) ·
+[Invest](#-investor-relations) ·
 [FAQ](#frequently-asked-questions) ·
 [Contributing](#contributing)
 
@@ -200,6 +201,24 @@ Every new port creates a new market. Every new market creates a new benchmark. E
 We call this sustainable innovation.
 
 Revenue projections are optimistic. Maintenance projections are unavailable.
+
+## 💸 Investor Relations
+
+We have received serious interest in a bajillion-dollar funding round.
+
+After careful due diligence, we have decided to redirect all investments toward something with a significantly better long-term return: children.
+
+<p>
+<a href="https://sos.hu/paypal/"><img src="https://img.shields.io/badge/Invest-in%20something%20that%20actually%20scales-f53003?style=for-the-badge" alt="Invest in something that actually scales"></a>
+</p>
+
+Every investment goes to SOS Children's Villages Hungary (SOS Gyermekfalvak), who give children without parental care a family, a home and a future.
+
+No equity. No tokens. No mainframes. Just actual social impact.
+
+Unlike every port listed above, this one has a proven track record, a clear roadmap and people who actually maintain it.
+
+<sub>We are not affiliated with SOS Children's Villages, we just like what they do. Your money goes straight to them; we never see a cent, which is consistent with our existing revenue model.</sub>
 
 ## Frequently Asked Questions
 

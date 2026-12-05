@@ -227,6 +227,15 @@
   .contrib-foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: end; margin-top: 3rem; }
   .contrib-foot .actions { display: flex; gap: .7rem; flex-wrap: wrap; }
 
+  /* Investor relations */
+  .term-fig { background: var(--red); }
+  .term-fig::before { background-image: linear-gradient(rgba(255,255,255,.14) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.14) 1px, transparent 1px); }
+  .term-fig dl { position: relative; margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .2rem 1.5rem; font: .78rem/1.6 var(--mono); color: #ffe3d9; }
+  .term-fig dt { text-transform: uppercase; letter-spacing: .06em; }
+  .term-fig dd { margin: 0; color: #fff; font-weight: 600; text-align: right; }
+  .invest-note { margin-top: 1.4rem; font-size: .78rem; color: var(--soft); max-width: 40em; }
+  .nav-right { display: flex; gap: .5rem; align-items: center; }
+
   /* Footer */
   footer { border-top: 1px solid var(--line); }
   .foot { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, .6fr)) minmax(0, 1.6fr); gap: 2rem; padding-top: 4rem; padding-bottom: 3rem; }
@@ -274,6 +283,7 @@
     .art { aspect-ratio: 4 / 3; }
     .langs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .brand small { display: none; }
+    .nav-right .btn.ghost { display: none; }
     .chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 -1.15rem; padding: 0 1.15rem .3rem; }
     .chip { flex: none; }
     .steps li { grid-template-columns: 2rem minmax(0, 1fr); }
@@ -375,10 +385,14 @@ const ROADMAP = [
         <a href="#lineage">The Emperor</a>
         <a href="#multiverse">Multiverse</a>
         <a href="#roadmap">Roadmap</a>
+        <a href="#invest">Invest</a>
         <a href="#faq">FAQ</a>
       </nav>
     </div>
-    <a class="btn sm" href="#contributing">Submit a port</a>
+    <div class="nav-right">
+      <a class="btn sm ghost" href="#invest">Invest</a>
+      <a class="btn sm" href="#contributing">Submit a port</a>
+    </div>
   </header>
 
   <main id="main">
@@ -413,6 +427,7 @@ const ROADMAP = [
           <a href="#scriptures">Scriptures</a>
           <a href="#roadmap">Roadmap</a>
           <a href="#strategy">Strategy</a>
+          <a href="#invest">Invest</a>
           <a href="#faq">FAQ</a>
           <a href="#contributing">Contributing</a>
         </nav>
@@ -521,6 +536,33 @@ const ROADMAP = [
           <p class="creed">Just because we can doesn't mean we should. <span>But apparently, we will.</span></p>
         </section>
 
+        <section id="invest" aria-labelledby="invest-title">
+          <h2 class="lead" id="invest-title">Investor Relations. <span>We have received serious interest in a bajillion-dollar funding round.</span></h2>
+          <div class="numbered">
+            <div>
+              <div class="fig-label" aria-hidden="true">TERM_SHEET.CBL</div>
+              <div class="code-fig term-fig">
+                <b>Term sheet.</b>
+                <dl>
+                  <dt>Equity</dt><dd>0%</dd>
+                  <dt>Tokens</dt><dd>0</dd>
+                  <dt>Mainframes</dt><dd>0</dd>
+                  <dt>Board seats</dt><dd>None</dd>
+                  <dt>Social impact</dt><dd>PIC 9(18)</dd>
+                </dl>
+              </div>
+            </div>
+            <div class="prose">
+              <p>After careful due diligence, we have decided to redirect all investments toward something with a significantly better long-term return: <strong>children.</strong></p>
+              <p>Every investment goes to SOS Children's Villages Hungary (SOS Gyermekfalvak), who give children without parental care a family, a home and a future.</p>
+              <p>No equity. No tokens. No mainframes. Just actual social impact.</p>
+              <p>Unlike every port listed above, this one has a proven track record, a clear roadmap and people who actually maintain it.</p>
+              <p style="margin-top:1.8rem"><a class="btn" href="https://sos.hu/paypal/">Invest in something that actually scales</a></p>
+            </div>
+          </div>
+          <p class="invest-note">We are not affiliated with SOS Children's Villages, we just like what they do. Your money goes straight to them; we never see a cent, which is consistent with our existing revenue model.</p>
+        </section>
+
         <section id="faq" aria-labelledby="faq-title">
           <h2 class="lead" id="faq-title">Frequently Asked Questions. <span>Nine of them, answered.</span></h2>
           <div class="faq">
@@ -593,6 +635,7 @@ const ROADMAP = [
           <li><a href="#multiverse">Multiverse</a></li>
           <li><a href="#scriptures">Scriptures</a></li>
           <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#invest">Invest</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
