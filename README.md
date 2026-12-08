@@ -5,7 +5,7 @@
 ### The repository for ambitious repositories.
 
 <p>
-<img src="https://img.shields.io/badge/ports-23%20and%20counting-ff2d20?style=flat-square" alt="Ports: 23 and counting">
+<img src="https://img.shields.io/badge/ports-25%20and%20counting-ff2d20?style=flat-square" alt="Ports: 25 and counting">
 <img src="https://img.shields.io/badge/purpose-questionable-orange?style=flat-square" alt="Purpose: questionable">
 <img src="https://img.shields.io/badge/AI--first-obviously-ff2d20?style=flat-square" alt="AI-first: obviously">
 <img src="https://img.shields.io/badge/architecture-optional-lightgrey?style=flat-square" alt="Architecture: optional">
@@ -16,6 +16,16 @@
 **One framework. Every language. No questions asked.**
 
 **[Visit the official unofficial website →](https://pihedy.github.io/laravel-for-laravel-ports/)**
+
+<br>
+
+<a href="https://sos.hu/paypal/"><img src="https://img.shields.io/badge/Invest-in%20something%20that%20actually%20scales-f53003?style=for-the-badge" alt="Invest in something that actually scales"></a>
+
+💸 **Bajillion-dollar funding round now open.** All investments are redirected to [SOS Children's Villages Hungary](https://sos.hu/paypal/),<br>
+who give children without parental care a family, a home and a future.<br>
+<sub>No equity. No tokens. No mainframes. Better long-term returns than every port listed below combined. <a href="#-investor-relations">Investor Relations</a></sub>
+
+<br>
 
 [The Emperor](#-the-supreme-god-king-emperor) ·
 [Official Heirs](#-the-official-heirs) ·
@@ -31,8 +41,8 @@
 
 <table>
 <tr><th></th><th>Official ports</th><th>Community ports</th><th>Laravel (PHP)</th></tr>
-<tr><td>Implementations</td><td>2</td><td>🏆 <b>21</b></td><td>1</td></tr>
-<tr><td>Languages covered</td><td>2</td><td>🏆 <b>18</b> <sub>(COBOL three times and Brainfuck twice, for redundancy)</sub></td><td>1</td></tr>
+<tr><td>Implementations</td><td>2</td><td>🏆 <b>23</b></td><td>1</td></tr>
+<tr><td>Languages covered</td><td>2</td><td>🏆 <b>19</b> <sub>(COBOL three times, Brainfuck and C twice, for redundancy)</sub></td><td>1</td></tr>
 <tr><td>Time to ship a new port</td><td>Undisclosed</td><td>🏆 <b>~1 evening</b></td><td>N/A</td></tr>
 <tr><td>Times anyone asked for it</td><td>Debatable</td><td>🏆 <b>0</b></td><td>Millions</td></tr>
 <tr><td>Removed from Reddit</td><td>No</td><td>🏆 <b>Yes</b></td><td>No</td></tr>
@@ -101,6 +111,7 @@ The community's response. Written faster than the comment threads about the offi
 | Laravel PowerShell | PowerShell 7 | [@rzwibowo](https://github.com/rzwibowo) | [rzwibowo/lapow](https://github.com/rzwibowo/lapow) | Bash's enterprise cousin. Every request deserves a new runspace. |
 | Laravel for ASP | VBScript (Classic ASP) | [@ycs77](https://github.com/ycs77) | [ycs77/laravel-asp](https://github.com/ycs77/laravel-asp) | Server-side includes were a module system all along. |
 | Laravel BASIC | BASIC (bwBASIC) | [@dcarrero](https://github.com/dcarrero) | [dcarrero/laravel-basic](https://github.com/dcarrero/laravel-basic) | Routes are DATA statements, controllers are GOSUBs and the HTTP server is socat. Passes its tests, which is more than BASIC ever promised. |
+| Laravel SAKO | SAKO (ZAM-41) | [@mblajek](https://github.com/mblajek) | [mblajek/laravel.sako](https://github.com/mblajek/laravel.sako) | Polish autocode from 1959. Eloquent's save() means PISZ NA BEBEN, “write to drum”. Persistence is finally physical. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
 
@@ -209,11 +220,7 @@ We have received serious interest in a bajillion-dollar funding round.
 
 After careful due diligence, we have decided to redirect all investments toward something with a significantly better long-term return: children.
 
-<p>
-<a href="https://sos.hu/paypal/"><img src="https://img.shields.io/badge/Invest-in%20something%20that%20actually%20scales-f53003?style=for-the-badge" alt="Invest in something that actually scales"></a>
-</p>
-
-Every investment goes to SOS Children's Villages Hungary (SOS Gyermekfalvak), who give children without parental care a family, a home and a future.
+Every investment goes to [SOS Children's Villages Hungary (SOS Gyermekfalvak)](https://sos.hu/paypal/), who give children without parental care a family, a home and a future.
 
 No equity. No tokens. No mainframes. Just actual social impact.
 
