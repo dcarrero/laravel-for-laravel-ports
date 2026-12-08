@@ -327,7 +327,7 @@ const PORTS = [
   { status: "community", name: "Laravel TI-83", lang: "TI-BASIC", creator: "matalaweb", repo: "matalaweb/laravel-ti83", why: "Finally, a use for the calculator you bought for Algebra II." },
   { status: "community", name: "Laravel AGC", lang: "Apollo Guidance Computer Assembly", creator: "matalaweb", repo: "matalaweb/laravel-agc", why: "If it can land on the Moon, it can handle your login form." },
   { status: "community", name: "Laravel V", lang: "V", creator: "laravelv", repo: "laravelv/laravel", why: "Familiar structure, explicit container, no globals. Also no PHP." },
-  { status: "community", name: "Laravel Nintendogs", lang: "C (libnds)", creator: "matalaweb", repo: "matalaweb/laravel-nintendogs", why: "Models must be fed, walked and petted. Neglected ones run away." },
+  { status: "community", name: "Laravel Nintendogs", lang: "C", creator: "matalaweb", repo: "matalaweb/laravel-nintendogs", why: "Models must be fed, walked and petted. Neglected ones run away." },
   { status: "community", name: "Laravel for Lua", lang: "Lua", creator: "jakeandreoli", repo: "jakeandreoli/laravel-for-lua", why: "The most elegant thing are arrays starting at 1." },
   { status: "community", name: "Laravel Binary", lang: "Machine code", creator: "xNiicki", repo: "xNiicki/laravel-binary", why: "Removing the compiler to eliminate the middleman. Straight off the roadmap below." },
   { status: "community", name: "Laravel for DCL", lang: "DCL (OpenVMS)", creator: "tyree731", repo: "tyree731/laravel-for-dcl", why: "VMS has had a scripting language, a process model and a record database since 1978. The web framework was simply late." },
@@ -709,7 +709,7 @@ const ROADMAP = [
   const bars = (heights) => `<svg viewBox="0 0 200 140" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">${heights.map((h, i) => `<g transform="translate(${30 + i * 34} ${140 - h})"><rect width="26" height="${h}" fill="rgba(255,255,255,.18)"/><rect width="26" height="6" fill="rgba(255,255,255,.6)"/></g>`).join("")}</svg>`;
   const figs = [
     ["Community implementations", community.length, "Implementations.", `Plus ${heirs.length} official ports and the original.`, [20, 40, 64, 92, 124]],
-    ["Languages covered", langCount.size, "Languages covered.", "COBOL three times and Brainfuck twice, for redundancy.", [30, 30, 72, 72, 112]],
+    ["Languages covered", langCount.size, "Languages covered.", "COBOL three times, Brainfuck and C twice, for redundancy.", [30, 30, 72, 72, 112]],
     ["Time to ship a new port", "~1", "Evening per port.", "Times anyone asked for it: 0.", [112, 72, 42, 20, 8]],
   ];
   $("#figs").innerHTML = figs.map(([label, n, cap, sub, h]) => `
@@ -721,7 +721,7 @@ const ROADMAP = [
   // ---- Comparison table (README numbers; implementation counts from data) ---------------------
   const rows = [
     ["Implementations", heirs.length, community.length, 1],
-    ["Languages covered", new Set(heirs.map((p) => p.lang)).size, `${langCount.size}<small>COBOL three times and Brainfuck twice, for redundancy</small>`, 1],
+    ["Languages covered", new Set(heirs.map((p) => p.lang)).size, `${langCount.size}<small>COBOL three times, Brainfuck and C twice, for redundancy</small>`, 1],
     ["Time to ship a new port", "Undisclosed", "~1 evening", "N/A"],
     ["Times anyone asked for it", "Debatable", "0", "Millions"],
     ["Removed from Reddit", "No", "Yes", "No"],

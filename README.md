@@ -17,6 +17,16 @@
 
 **[Visit the official unofficial website →](https://pihedy.github.io/laravel-for-laravel-ports/)**
 
+<br>
+
+<a href="https://sos.hu/paypal/"><img src="https://img.shields.io/badge/Invest-in%20something%20that%20actually%20scales-f53003?style=for-the-badge" alt="Invest in something that actually scales"></a>
+
+💸 **Bajillion-dollar funding round now open.** All investments are redirected to [SOS Children's Villages Hungary](https://sos.hu/paypal/),<br>
+who give children without parental care a family, a home and a future.<br>
+<sub>No equity. No tokens. No mainframes. Better long-term returns than every port listed below combined. <a href="#-investor-relations">Investor Relations</a></sub>
+
+<br>
+
 [The Emperor](#-the-supreme-god-king-emperor) ·
 [Official Heirs](#-the-official-heirs) ·
 [The Multiverse](#-the-laravel-multiverse) ·
@@ -32,7 +42,7 @@
 <table>
 <tr><th></th><th>Official ports</th><th>Community ports</th><th>Laravel (PHP)</th></tr>
 <tr><td>Implementations</td><td>2</td><td>🏆 <b>23</b></td><td>1</td></tr>
-<tr><td>Languages covered</td><td>2</td><td>🏆 <b>20</b> <sub>(COBOL three times and Brainfuck twice, for redundancy)</sub></td><td>1</td></tr>
+<tr><td>Languages covered</td><td>2</td><td>🏆 <b>19</b> <sub>(COBOL three times, Brainfuck and C twice, for redundancy)</sub></td><td>1</td></tr>
 <tr><td>Time to ship a new port</td><td>Undisclosed</td><td>🏆 <b>~1 evening</b></td><td>N/A</td></tr>
 <tr><td>Times anyone asked for it</td><td>Debatable</td><td>🏆 <b>0</b></td><td>Millions</td></tr>
 <tr><td>Removed from Reddit</td><td>No</td><td>🏆 <b>Yes</b></td><td>No</td></tr>
@@ -209,11 +219,7 @@ We have received serious interest in a bajillion-dollar funding round.
 
 After careful due diligence, we have decided to redirect all investments toward something with a significantly better long-term return: children.
 
-<p>
-<a href="https://sos.hu/paypal/"><img src="https://img.shields.io/badge/Invest-in%20something%20that%20actually%20scales-f53003?style=for-the-badge" alt="Invest in something that actually scales"></a>
-</p>
-
-Every investment goes to SOS Children's Villages Hungary (SOS Gyermekfalvak), who give children without parental care a family, a home and a future.
+Every investment goes to [SOS Children's Villages Hungary (SOS Gyermekfalvak)](https://sos.hu/paypal/), who give children without parental care a family, a home and a future.
 
 No equity. No tokens. No mainframes. Just actual social impact.
 
